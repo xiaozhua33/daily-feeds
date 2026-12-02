@@ -1,0 +1,102 @@
+[
+ {
+  "claim": "抓取时间东京时间12月1日早上7点09分",
+  "quote": "2026-12-01 07:09 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之零点六（-0.585%）",
+  "quote": "\"priceChangePercent\":\"-0.585\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万九千一百二十美元（59124）",
+  "quote": "\"lastPrice\":\"59124.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低五万七千八百七十左右（57873）",
+  "quote": "\"lowPrice\":\"57873.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高六万零六百五十左右（60652）",
+  "quote": "\"highPrice\":\"60652.01000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "上下差了大约两千七百八十美元（计算得出：60652.01-57873=2779）",
+  "quote": "\"highPrice\":\"60652.01000000\",\"lowPrice\":\"57873.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之零点七（0.669%）",
+  "quote": "\"priceChangePercent\":\"0.669\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百五十二美元（1652.21）",
+  "quote": "\"lastPrice\":\"1652.21000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百九十一左右（1691.27）",
+  "quote": "\"highPrice\":\"1691.27000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百一十八左右（1618.21）",
+  "quote": "\"lowPrice\":\"1618.21000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是19",
+  "quote": "\"value\": \"19\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是11",
+  "quote": "\"value\": \"11\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "比特币这个月大约跌了百分之二十三，2022年6月以来最差",
+  "quote": "The largest cryptocurrency has dropped about 23% this month, on course for its steepest monthly decline since June 2022",
+  "source": "coindesk_btc_worst_month_since_2022.md"
+ },
+ {
+  "claim": "11月30日跌破五万八千美元（58,000），创今年新低",
+  "quote": "Bitcoin prices slid to a new 2026 low on Monday, falling below $58,000",
+  "source": "marketwatch_btc_new_2026_low.md"
+ },
+ {
+  "claim": "现货比特币ETF 11月流出57.8亿美元（5.78 billion），单月最多",
+  "quote": "November's outflows already total $5.78 billion, the largest for any month on record",
+  "source": "coindesk_btc_worst_month_since_2022.md"
+ },
+ {
+  "claim": "比6月前纪录45.1亿美元（4.51 billion）高大约百分之二十八",
+  "quote": "about 28% above the previous monthly record of $4.51 billion in June, according to SoSoValue data",
+  "source": "cointelegraph_btc_etf_record_outflows.md"
+ },
+ {
+  "claim": "看跌期权成交4704枚，差不多是看涨期权2560枚的两倍",
+  "quote": "traded 4,704 BTC across Deribit expiries through Dec. 11, almost double the 2,560 BTC of calls",
+  "source": "coindesk_btc_worst_month_since_2022.md"
+ },
+ {
+  "claim": "Sberbank从12月1日起分批开放",
+  "quote": "С 1 декабря банк начнет поэтапно открывать доступ к операциям с цифровой валютой",
+  "source": "vedomosti_sberbank_crypto_wallet.md"
+ },
+ {
+  "claim": "俄罗斯央行11月26日批准投资者测试规则",
+  "quote": "26 ноября Банк России утвердил первые базовые стандарты с правилами тестирования для инвесторов",
+  "source": "vedomosti_sberbank_crypto_wallet.md"
+ },
+ {
+  "claim": "俄罗斯的交易所从11月22日起获准组织加密货币交易",
+  "quote": "С 22 ноября российские биржи получили право проводить организованные торги криптовалютами",
+  "source": "vedomosti_sberbank_crypto_wallet.md"
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "claim": "比特币过去24小时跌了大约百分之一点五",
+  "quote": "\"priceChangePercent\":\"-1.522\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万九千七百美元",
+  "quote": "\"lastPrice\":\"59723.28000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币24小时最高六万二千二百左右",
+  "quote": "\"highPrice\":\"62248.91000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币24小时最低五万八千八百左右",
+  "quote": "\"lowPrice\":\"58792.37000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊过去24小时跌了大约百分之二点四",
+  "quote": "\"priceChangePercent\":\"-2.369\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百五十九美元",
+  "quote": "\"lastPrice\":\"1659.34000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千七百五十五左右",
+  "quote": "\"highPrice\":\"1755.22000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百三十四左右",
+  "quote": "\"lowPrice\":\"1634.03000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "抓取时间东京时间11月28日7点08分",
+  "quote": "2026-11-28 07:08 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "恐贪指数是12",
+  "quote": "\"value\": \"12\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "昨天是11",
+  "quote": "\"value\": \"11\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "大约70亿美元的Deribit期权到期",
+  "quote": "the expiration of roughly $7 billion in Deribit options",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "比特币先冲到六万二千一百多，30分钟内跌到五万八千七百左右；跌了三千多美元（计算得出：62125-58719=3406）",
+  "quote": "sudden selling pressure sent it tumbling to $58,719 within 30 minutes",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "盘中最高六万二千一百多",
+  "quote": "intraday peak of $62,125",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "美东时间上午10点24分开始急跌（换算成东京时间是28日凌晨0点24分，计算得出）",
+  "quote": "By 10:24 a.m., bitcoin was hovering just below $61,500",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "整个加密市场一天强平大约4.78亿美元，多单占2.77亿以上",
+  "quote": "liquidations reached $478 million, with wiped-out long positions accounting for more than $277 million",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "11月美国现货比特币ETF流出超过50亿美元",
+  "quote": "November outflows from spot bitcoin exchange-traded funds surpassed $5 billion",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "BIT Research：看跌持仓比从10月的0.55升到0.89（稿中只引用为'很多机构买了看跌期权'的依据）",
+  "quote": "The put-call ratio rose to around 0.89 from 0.55 in October",
+  "source": "bitcoincom_options_expiry_selloff.md"
+ },
+ {
+  "claim": "第44/2026号皇家法令，11月24日通过",
+  "quote": "RD-ley 44/2026, de 24 de noviembre",
+  "source": "iberley_rdl44_2026_df6.md"
+ },
+ {
+  "claim": "11月25日刊登在官方公报",
+  "quote": "lo recoge el Boletín Oficial del Estado del 25-11",
+  "source": "finreg360_sepblac.md"
+ },
+ {
+  "claim": "暂停账户（含加密资产账户）最多5个工作日",
+  "quote": "España podrá congelar cuentas de criptomonedas por 5 días hábiles sin orden judicial",
+  "source": "criptonoticias_espana_congelar.md"
+ },
+ {
+  "claim": "暂停正在进行的交易最多10个工作日",
+  "quote": "Las transacciones en curso podrán suspenderse hasta por 10 días hábiles",
+  "source": "criptonoticias_espana_congelar.md"
+ },
+ {
+  "claim": "2027年1月25日生效",
+  "quote": "Estas modificaciones entran en vigor el 25-1-2027",
+  "source": "finreg360_sepblac.md"
+ }
+]

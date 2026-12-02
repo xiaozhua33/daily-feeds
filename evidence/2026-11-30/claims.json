@@ -1,0 +1,112 @@
+[
+ {
+  "claim": "比特币过去24小时涨了大约百分之零点二",
+  "quote": "\"priceChangePercent\":\"0.195\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万九千三百七十美元",
+  "quote": "\"lastPrice\":\"59374.01000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高六万一千",
+  "quote": "\"highPrice\":\"61000.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低五万八千二百四十左右",
+  "quote": "\"lowPrice\":\"58237.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "上下差了将近两千八百美元（计算得出：61000-58237=2763）",
+  "quote": "\"highPrice\":\"61000.00000000\",\"lowPrice\":\"58237.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之零点三",
+  "quote": "\"priceChangePercent\":\"-0.300\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百三十七美元",
+  "quote": "\"lastPrice\":\"1637.07000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百八十一左右",
+  "quote": "\"highPrice\":\"1681.43000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百零三左右",
+  "quote": "\"lowPrice\":\"1603.23000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是11",
+  "quote": "\"value\": \"11\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "昨天的恐贪指数是10",
+  "quote": "\"value\": \"10\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "抓取时间东京11月30日早上7点13分",
+  "quote": "2026-11-30 07:13 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "Investing.com 11月27日文章",
+  "quote": "Published 11/27/2026, 04:32 PM",
+  "source": "investing_fed_december_hike.md"
+ },
+ {
+  "claim": "12月9日加息0.25个百分点概率99.2%，目标区间4%到4.25%",
+  "quote": "CME FedWatch showed a 99.2% chance of a quarter-point hike on Dec. 9 as of early Friday, Nov. 27. That would take the Fed’s target range to 4.00% to 4.25%.",
+  "source": "investing_fed_december_hike.md"
+ },
+ {
+  "claim": "美联储从11月28日起进入静默期",
+  "quote": "Its blackout period starts on Saturday, Nov. 28",
+  "source": "investing_fed_december_hike.md"
+ },
+ {
+  "claim": "非农就业报告美东12月4日周五早上8点半公布（东京晚上10点半为计算得出，美东+14小时）",
+  "quote": "The biggest piece is the November jobs report on Friday, Dec. 4, at 8:30 a.m. ET.",
+  "source": "investing_fed_december_hike.md"
+ },
+ {
+  "claim": "到1月27日会议前加两次的概率60.1%",
+  "quote": "futures gave a 60.1% chance that the Fed will have hiked twice by its Jan. 27 meeting",
+  "source": "investing_fed_december_hike.md"
+ },
+ {
+  "claim": "The Block 11月20日报道",
+  "quote": "November 20, 2026, 1:17PM EST",
+  "source": "theblock_jpmorgan_mining_cost.md"
+ },
+ {
+  "claim": "摩根大通估算平均生产成本约八万六千美元",
+  "quote": "JPMorgan's estimated production cost of $86,000",
+  "source": "theblock_jpmorgan_mining_cost.md"
+ },
+ {
+  "claim": "按今天价格差了两万六千多美元（计算得出：86000-59374=26626）",
+  "quote": "\"lastPrice\":\"59374.01000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "Keel第三季度卖掉2520枚比特币，全部存货加当季挖到的，换来1.92亿美元",
+  "quote": "the Company sold 2,520 Bitcoin, comprising its entire treasury position of 2,261 Bitcoin and the 259 Bitcoin mined during the quarter, totaling $192 million in proceeds",
+  "source": "sec_keel_q3_2026_results.md"
+ },
+ {
+  "claim": "美国矿场第二季度停了，转做AI相关数据中心",
+  "quote": "deliberate cessation of U.S. Bitcoin mining operations during Q2 2026 in order to advance HPC/AI development",
+  "source": "sec_keel_q3_2026_results.md"
+ }
+]

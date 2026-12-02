@@ -1,0 +1,127 @@
+[
+ {
+  "claim": "抓取时间东京时间12月2日早上7点11分",
+  "quote": "2026-12-02 07:11 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约百分之二（1.988%）",
+  "quote": "\"priceChangePercent\":\"1.988\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约六万零二百七十美元（60270）",
+  "quote": "\"lastPrice\":\"60270.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低五万八千七百九十左右（58792.37）",
+  "quote": "\"lowPrice\":\"58792.37000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高六万一千五百（61500）",
+  "quote": "\"highPrice\":\"61500.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "上下差了大约两千七百美元（计算得出：61500-58792.37=2707.63）",
+  "quote": "\"highPrice\":\"61500.00000000\",\"lowPrice\":\"58792.37000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之一点四（1.437%）",
+  "quote": "\"priceChangePercent\":\"1.437\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百七十七美元（1676.76）",
+  "quote": "\"lastPrice\":\"1676.76000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千七百二十六（1726）",
+  "quote": "\"highPrice\":\"1726.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百五十左右（1649.97）",
+  "quote": "\"lowPrice\":\"1649.97000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是12",
+  "quote": "\"value\": \"12\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是19",
+  "quote": "\"value\": \"19\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "11月跌了大约百分之二十三（23%）",
+  "quote": "Bitcoin rose Tuesday after sliding 23% in November",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "回到六万一千美元以上（61,000）",
+  "quote": "Bitcoin bounces to $61,000 after worst month since 2022",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "ETF周一流出4.235亿美元（423.5 million），连续9个交易日",
+  "quote": "U.S. spot bitcoin ETFs lost $423.5 million on Monday, according to Farside Investors, a ninth straight session of outflows",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "11月一共流出62亿美元（6.2 billion）",
+  "quote": "The withdrawals brought November’s net outflows to $6.2 billion, the largest on record.",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "24小时有3.75亿美元（375 million）合约仓位被爆仓",
+  "quote": "Traders had $375 million of crypto futures positions liquidated over the past 24 hours",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "持仓量24小时涨5.4%，价格涨2.9%",
+  "quote": "climbing 5.4% over 24 hours against a 2.9% price gain",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "美联储12月8日到9日开会",
+  "quote": "the Federal Reserves's Dec. 8-9 meeting",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "报道日期12月1日（Dec 1）",
+  "quote": "Published Dec 1, 2026, 6:43 a.m. EST",
+  "source": "coindesk_btc_tops_61000.md"
+ },
+ {
+  "claim": "Bitcoin Magazine 12月1日报道",
+  "quote": "December 1, 2026",
+  "source": "bitcoinmagazine_moex_bitcoin_trading.md"
+ },
+ {
+  "claim": "莫斯科时间早上9点开始交易",
+  "quote": "Trading in bitcoin, ether and Tether’s USDT began at 9 a.m. Moscow time",
+  "source": "bitcoinmagazine_moex_bitcoin_trading.md"
+ },
+ {
+  "claim": "开盘几分钟比全球价格高约百分之十一（11%）",
+  "quote": "Bitcoin traded about 11% above global levels in the opening minutes on Moscow Exchange",
+  "source": "bitcoinmagazine_moex_bitcoin_trading.md"
+ },
+ {
+  "claim": "每年每家券商最多30万卢布（300,000）",
+  "quote": "Non-qualified investors can then buy no more than 300,000 rubles of crypto a year",
+  "source": "bitcoinmagazine_moex_bitcoin_trading.md"
+ },
+ {
+  "claim": "俄罗斯央行禁令从12月1日到5月31日",
+  "quote": "from Dec. 1 through May 31",
+  "source": "coindesk_russia_blocks_nonresidents.md"
+ }
+]

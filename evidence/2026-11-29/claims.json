@@ -1,0 +1,97 @@
+[
+ {
+  "claim": "比特币过去24小时跌了大约百分之零点七五",
+  "quote": "\"priceChangePercent\":\"-0.750\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万九千二百八十美元",
+  "quote": "\"lastPrice\":\"59279.66000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币24小时最高六万零二百六十左右",
+  "quote": "\"highPrice\":\"60266.01000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币24小时最低五万八千九百三十左右",
+  "quote": "\"lowPrice\":\"58934.56000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之一",
+  "quote": "\"priceChangePercent\":\"-1.018\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百四十三美元",
+  "quote": "\"lastPrice\":\"1642.76000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百七十三左右",
+  "quote": "\"highPrice\":\"1672.80000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百三十五左右",
+  "quote": "\"lowPrice\":\"1634.62000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是10",
+  "quote": "\"value\": \"10\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "昨天的恐贪指数是12",
+  "quote": "\"value\": \"12\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "抓取时间东京时间11月29日早上7点09分",
+  "quote": "2026-11-29 07:09 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "11月27日美国现货比特币ETF一天净流出约3.89亿美元",
+  "quote": "| 27 Nov 2026 | (327.2) | (20.8) | (12.3) | (5.7) | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | (23.0) | 0.0 | (389.0) |",
+  "source": "farside_btc_etf_flow.md"
+ },
+ {
+  "claim": "其中IBIT流出约3.27亿美元",
+  "quote": "| 27 Nov 2026 | (327.2)",
+  "source": "farside_btc_etf_flow.md"
+ },
+ {
+  "claim": "连续8个交易日净流出（eight-session streak），这8天合计约34.4亿美元",
+  "quote": "Outflows over the latest eight-session streak alone totalled about $3.44 billion",
+  "source": "investing_btc_59500_etf_outflows.md"
+ },
+ {
+  "claim": "11月截至周五累计流出约57.8亿美元，超过6月45.1亿美元的纪录",
+  "quote": "November withdrawals have reached a record $5.78 billion through Friday, surpassing the previous monthly record of $4.51 billion recorded in June",
+  "source": "investing_btc_59500_etf_outflows.md"
+ },
+ {
+  "claim": "比特币上周一度跌到约五万五千三百美元，大约两年来的低点",
+  "quote": "briefly falling to around $55,300, its weakest level in roughly two years",
+  "source": "investing_btc_59500_etf_outflows.md"
+ },
+ {
+  "claim": "之后反弹到六万四千五百左右",
+  "quote": "It subsequently climbed to $64,516.2 on November 23",
+  "source": "investing_btc_59500_etf_outflows.md"
+ },
+ {
+  "claim": "摩根大通说Strategy估值相对持币跌到约0.88倍历史新低",
+  "quote": "The ratio has fallen to around 0.88x, below the previous low seen in late June",
+  "source": "theblock_jpmorgan_strategy_mnav.md"
+ },
+ {
+  "claim": "Strategy面板11月25日显示mNAV 0.88倍，后来回到0.94倍",
+  "quote": "Strategy's dashboard showed an mNAV of 0.88x at 10:39 a.m. ET on Nov. 25, which later rose to 0.94x",
+  "source": "theblock_jpmorgan_strategy_mnav.md"
+ }
+]
