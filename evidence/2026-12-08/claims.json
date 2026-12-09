@@ -1,0 +1,92 @@
+[
+ {
+  "claim": "抓取时间东京时间12月8日早上7点15分",
+  "quote": "2026-12-08 07:15 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约百分之二点七（2.710%）",
+  "quote": "\"priceChangePercent\":\"2.710\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万七千六百七十美元（47677.35）",
+  "quote": "\"lastPrice\":\"47677.35000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高四万八千七百六十左右（48766.96）",
+  "quote": "\"highPrice\":\"48766.96000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低四万五千五百五十左右（45552.11）",
+  "quote": "\"lowPrice\":\"45552.11000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之零点八（0.807%）",
+  "quote": "\"priceChangePercent\":\"0.807\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百五十二美元（1452.43）",
+  "quote": "\"lastPrice\":\"1452.43000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千五百一十八左右（1518.35）",
+  "quote": "\"highPrice\":\"1518.35000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千四百一十七左右（1416.83）",
+  "quote": "\"lowPrice\":\"1416.83000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是8",
+  "quote": "\"value\": \"8\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "上周美国现货比特币ETF净流出大约18亿美元（$1.8 billion）",
+  "quote": "US spot Bitcoin exchange-traded funds (ETFs) saw around $1.8 billion in net outflows last week",
+  "source": "cointelegraph_btc_rebound_fed.md"
+ },
+ {
+  "claim": "议息会议在12月8日到9日召开",
+  "quote": "December 8-9*",
+  "source": "federalreserve_fomc_calendar.md"
+ },
+ {
+  "claim": "美国东部时间9日下午两点公布，东京时间12月10日凌晨4点（由19:00 UTC换算得出）",
+  "quote": "The statement lands at 19:00 UTC",
+  "source": "phemex_fomc_dates.md"
+ },
+ {
+  "claim": "加息25个基点、利率百分之四到四点二五、概率百分之九十四点九",
+  "quote": "traders were pricing in a 94.9% chance of a 25-basis-point rate increase to a range of 4% to 4.25%, according to CME FedWatch",
+  "source": "cointelegraph_btc_rebound_fed.md"
+ },
+ {
+  "claim": "路透社调查的93位经济学家全部预计12月加息",
+  "quote": "All 93 economists surveyed by Reuters last week expected the Fed to raise rates in December",
+  "source": "cointelegraph_btc_rebound_fed.md"
+ },
+ {
+  "claim": "9位比特币核心开发者在12月3日承诺",
+  "quote": "The plan comes from a Dec. 3 statement signed by nine Bitcoin Core contributors",
+  "source": "bitcoinmagazine_consortium_pq.md"
+ },
+ {
+  "claim": "2027年1月底前交出草案",
+  "quote": "They set a target of the end of January 2027 for proposals",
+  "source": "bitcoinmagazine_consortium_pq.md"
+ }
+]

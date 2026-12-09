@@ -1,0 +1,127 @@
+[
+ {
+  "claim": "抓取时间东京时间12月3日早上7点07分",
+  "quote": "2026-12-03 07:07 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之一点四（-1.409%）",
+  "quote": "\"priceChangePercent\":\"-1.409\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万九千三百七十美元（59365.54）",
+  "quote": "\"lastPrice\":\"59365.54000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高六万零七百五十左右（60751.05）",
+  "quote": "\"highPrice\":\"60751.05000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低五万八千九百七十左右（58973.42）",
+  "quote": "\"lowPrice\":\"58973.42000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "上下差了大约一千八百美元（计算得出：60751.05-58973.42=1777.63）",
+  "quote": "\"highPrice\":\"60751.05000000\",\"lowPrice\":\"58973.42000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之零点七（-0.745%）",
+  "quote": "\"priceChangePercent\":\"-0.745\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百六十三美元（1662.91）",
+  "quote": "\"lastPrice\":\"1662.91000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百九十八左右（1698.48）",
+  "quote": "\"highPrice\":\"1698.48000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千六百四十八左右（1648.08）",
+  "quote": "\"lowPrice\":\"1648.08000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是12，和前一期一样（两期都是12）",
+  "quote": "\"value\": \"12\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "CoinDesk美东时间12月2日报道",
+  "quote": "Dec 2, 2026, 6:45 a.m. EST",
+  "source": "coindesk_etf_outflow_10days.md"
+ },
+ {
+  "claim": "12月1日净流出3.14亿美元，连续10个交易日，累计大约42亿美元",
+  "quote": "Investors pulled $314 million from spot bitcoin exchange-traded funds on Dec. 1, extending a 10-day streak of net withdrawals totaling about $4.2 billion, according to SoSoValue.",
+  "source": "coindesk_etf_outflow_10days.md"
+ },
+ {
+  "claim": "6月份那次13天流出44亿美元的纪录",
+  "quote": "That’s just short of the $4.4 billion that exited during June’s record 13-day capital flight.",
+  "source": "coindesk_etf_outflow_10days.md"
+ },
+ {
+  "claim": "11月全月流出62亿美元，是纪录",
+  "quote": "after a record $6.2 billion outflow last month",
+  "source": "coindesk_etf_outflow_10days.md"
+ },
+ {
+  "claim": "十年期国债收益率回到百分之五以上，一周前是百分之四点八",
+  "quote": "The yield on the U.S. 10-year Treasury note is back above 5%, up from 4.8% a week ago",
+  "source": "coindesk_10y_yield_tops_5.md"
+ },
+ {
+  "claim": "比特币一周多一直在六万美元上下",
+  "quote": "The price of bitcoin has been hovering around $60,000 for over a week.",
+  "source": "coindesk_10y_yield_tops_5.md"
+ },
+ {
+  "claim": "一过六万，买盘就跟不上",
+  "quote": "spot demand keeps evaporating whenever prices clear $60,000",
+  "source": "coindesk_etf_outflow_10days.md"
+ },
+ {
+  "claim": "CoinDesk美东时间12月2日报道（币安）",
+  "quote": "Dec 2, 2026, 11:54 a.m. EST",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "10月29日攻击，朝鲜TraderTraitor",
+  "quote": "The Oct. 29 attack, which U.S. federal investigators and blockchain analysts attributed to North Korea’s TraderTraitor hacking group",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "大约63亿美元",
+  "quote": "apologized for October's $6.3 billion hack",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "11月26日恢复提币",
+  "quote": "Withdrawals were restored on Nov. 26",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "冻结了27亿到30亿美元",
+  "quote": "froze between $2.7 billion and $3 billion of the stolen assets",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "SAFU只有5亿美元USDC，是10亿美元目标的一半",
+  "quote": "now holds $500 million in USDC, half the $1 billion target",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ },
+ {
+  "claim": "按监管要求换掉剩下的7500个比特币，大约4.5亿美元",
+  "quote": "Binance replaced the fund's remaining 7,500 bitcoin BTC$59,757.26, worth about $450 million, this week at the behest of regulators",
+  "source": "coindesk_binance_teng_apology_safu.md"
+ }
+]

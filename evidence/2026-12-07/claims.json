@@ -1,0 +1,77 @@
+[
+ {
+  "claim": "抓取时间东京时间12月7日早上7点15分",
+  "quote": "2026-12-07 07:15 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约百分之六点二（6.196%）",
+  "quote": "\"priceChangePercent\":\"6.196\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万六千四百三十美元（46433.13）",
+  "quote": "\"lastPrice\":\"46433.13000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高四万七千三百一十左右（47314.31）",
+  "quote": "\"highPrice\":\"47314.31000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低四万二千五百四十左右（42540.02）",
+  "quote": "\"lowPrice\":\"42540.02000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之七点三（7.270%）",
+  "quote": "\"priceChangePercent\":\"7.270\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百四十一美元（1441.36）",
+  "quote": "\"lastPrice\":\"1441.36000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千四百六十五左右（1464.74）",
+  "quote": "\"highPrice\":\"1464.74000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低一千三百一十三左右（1312.65）",
+  "quote": "\"lowPrice\":\"1312.65000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是8",
+  "quote": "\"value\": \"8\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期恐贪指数是9",
+  "quote": "\"value\": \"9\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "比特币周日一度涨到47127美元，比周六最低点高大约15%",
+  "quote": "The price jumped to an intraday high of $47,127, a 15% gain from its lowest level on Saturday",
+  "source": "benzinga_bitcoin_rebound_46000.md"
+ },
+ {
+  "claim": "美国现货比特币ETF这个月已流出超过13亿美元，11月流出62亿美元",
+  "quote": "Spot Bitcoin ETFs have lost over $1.3 billion this month after losing $6.2 billion in November",
+  "source": "benzinga_bitcoin_rebound_46000.md"
+ },
+ {
+  "claim": "以太坊基金会研究员12月6日发布BN254安全警告",
+  "quote": "Posted by Justin Drake, Antonio Sanso on December 6, 2026",
+  "source": "ef_blog_bn254_security_warning.md"
+ },
+ {
+  "claim": "BN254（曲线名中的数字254）",
+  "quote": "a security warning about BN254, a curve relied upon by Tornado Cash",
+  "source": "ef_blog_bn254_security_warning.md"
+ }
+]

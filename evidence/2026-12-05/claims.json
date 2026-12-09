@@ -1,0 +1,102 @@
+[
+ {
+  "claim": "抓取时间东京时间12月5日早上7点14分",
+  "quote": "2026-12-05 07:14 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之十（-10.059%）",
+  "quote": "\"priceChangePercent\":\"-10.059\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万八千三百四十美元（48343.90）",
+  "quote": "\"lastPrice\":\"48343.90000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高五万四千三百五十左右（54348.89）",
+  "quote": "\"highPrice\":\"54348.89000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低到过四万七千五百（47500.00）",
+  "quote": "\"lowPrice\":\"47500.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之八点二（-8.169%）",
+  "quote": "\"priceChangePercent\":\"-8.169\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千五百零六美元（1505.98）",
+  "quote": "\"lastPrice\":\"1505.98000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百五十一左右（1651.38）",
+  "quote": "\"highPrice\":\"1651.38000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低到过一千四百九十五（1494.90）",
+  "quote": "\"lowPrice\":\"1494.90000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是13",
+  "quote": "\"value\": \"13\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "比特币跌破五万美元（$50,000），两年来第一次",
+  "quote": "fell below $50,000 for the first time in two years on Friday",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "持币人一天已实现亏损40亿美元（$4 billion）",
+  "quote": "with holders realizing $4 billion in losses",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "超过2022年6月的32亿美元（$3.2 billion）",
+  "quote": "$3.2 billion peak of June 2022",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "周四全市场爆仓超过27亿美元（$2.7 billion）",
+  "quote": "more than $2.7 billion worth of liquidations across all cryptocurrencies on Thursday",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "2025年10月的最高点在十二万六千美元以上（$126,000）",
+  "quote": "Bitcoin hit an all-time high above $126,000 in October 2025",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "已经跌了六成多（60%）",
+  "quote": "has since fallen more than 60%",
+  "source": "cnbc_bitcoin_below_50000.md"
+ },
+ {
+  "claim": "11月非农就业减少了6000人（6,000）",
+  "quote": "Nonfarm payrolls unexpectedly fell a seasonally adjusted 6,000 in November",
+  "source": "cnbc_jobs_report_november.md"
+ },
+ {
+  "claim": "市场原本预计增加8.6万人（86,000）",
+  "quote": "The consensus estimate had been for a gain of 86,000 jobs",
+  "source": "cnbc_jobs_report_november.md"
+ },
+ {
+  "claim": "失业率降到4%",
+  "quote": "The unemployment rate moved down to 4%",
+  "source": "cnbc_jobs_report_november.md"
+ }
+]

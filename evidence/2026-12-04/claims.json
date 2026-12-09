@@ -1,0 +1,82 @@
+[
+ {
+  "claim": "抓取时间东京时间12月4日早上7点07分",
+  "quote": "2026-12-04 07:07 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之九点七（-9.749%）",
+  "quote": "\"priceChangePercent\":\"-9.749\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万三千五百六十美元（53561.49）",
+  "quote": "\"lastPrice\":\"53561.49000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高五万九千六百四十左右（59639.82）",
+  "quote": "\"highPrice\":\"59639.82000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低到过五万零八百五十五（50855.00）",
+  "quote": "\"lowPrice\":\"50855.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "上下差了大约八千八百美元（计算得出：59639.82-50855.00=8784.82）",
+  "quote": "\"highPrice\":\"59639.82000000\",\"lowPrice\":\"50855.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之一点六（-1.590%）",
+  "quote": "\"priceChangePercent\":\"-1.590\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千六百三十六美元（1636.16）",
+  "quote": "\"lastPrice\":\"1636.16000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高一千六百七十一左右（1670.97）",
+  "quote": "\"highPrice\":\"1670.97000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低到过一千四百八十（1480.00）",
+  "quote": "\"lowPrice\":\"1480.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数是13，极度恐惧",
+  "quote": "\"value\": \"13\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是12",
+  "quote": "\"value\": \"12\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "美东时间12月2日NSA发布公告",
+  "quote": "Press Release | Dec. 2, 2026",
+  "source": "nsa_press_release.md"
+ },
+ {
+  "claim": "同一天联合声明（12月2日）",
+  "quote": "Released December 02, 2026",
+  "source": "cisa_joint_statement.md"
+ },
+ {
+  "claim": "2027年1月底前拿出方案草稿",
+  "quote": "We intend to draft a set of proposals by the end of January 2027",
+  "source": "coindesk_core_devs_quantum_fix.md"
+ },
+ {
+  "claim": "比特币从低点反弹了大约2000美元",
+  "quote": "bitcoin about a $2,000 lift off its low",
+  "source": "coindesk_core_devs_quantum_fix.md"
+ }
+]
