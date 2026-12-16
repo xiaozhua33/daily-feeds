@@ -1,0 +1,102 @@
+[
+ {
+  "claim": "抓取时间东京时间12月12日早上7点15分",
+  "quote": "2026-12-12 07:15 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之一点六（-1.615%）",
+  "quote": "\"priceChangePercent\":\"-1.615\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万六千六百美元（46615.96）",
+  "quote": "\"lastPrice\":\"46615.96000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约四万七千四百七十（47467.56）",
+  "quote": "\"highPrice\":\"47467.56000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约四万五千六百五十（45649.23）",
+  "quote": "\"lowPrice\":\"45649.23000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之一点四（-1.426%）",
+  "quote": "\"priceChangePercent\":\"-1.426\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百四十美元（1440.17）",
+  "quote": "\"lastPrice\":\"1440.17000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千四百六十七（1467.44）",
+  "quote": "\"highPrice\":\"1467.44000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百一十二（1411.77）",
+  "quote": "\"lowPrice\":\"1411.77000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "比特币连续九周下跌，追平2022年5月纪录",
+  "quote": "That would break the nine-week record set in May 2022",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "九周一共跌了大约百分之四十六（46%）",
+  "quote": "Bitcoin has lost about 46% over the nine weeks",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "周日周线收盘低于46492美元就连跌十周",
+  "quote": "A Sunday close below $46,492 would mark a 10th straight weekly decline",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "纳斯达克100指数比10月高点低了大约百分之十七（17%）",
+  "quote": "roughly 17% below its October peak",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "比特币12月5日低点40994美元",
+  "quote": "Dec. 5 low of $40,994",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "过去三次熊市在11月到1月之间见底（2015年1月、2018年12月、2022年11月）",
+  "quote": "The previous three bear markets bottomed in January 2015, December 2018 and November 2022",
+  "source": "coindesk_weekly_losing_streak.md"
+ },
+ {
+  "claim": "Ledger官方页面12月11日更新",
+  "quote": "Last updated: 12/11/2026",
+  "source": "ledger_official_taproot_update.md"
+ },
+ {
+  "claim": "2.6.0以前的旧版Ledger比特币应用",
+  "quote": "Ledger Bitcoin app older than 2.6.0",
+  "source": "ledger_official_taproot_update.md"
+ },
+ {
+  "claim": "先把比特币应用升级到2.6.0",
+  "quote": "Update the Ledger Bitcoin app to the 2.6.0 version",
+  "source": "ledger_official_taproot_update.md"
+ },
+ {
+  "claim": "Ledger不会问你要24个助记词",
+  "quote": "Ledger will never call, DM, or ask for your 24-word recovery phrase",
+  "source": "ledger_official_taproot_update.md"
+ }
+]

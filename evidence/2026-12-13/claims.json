@@ -1,0 +1,97 @@
+[
+ {
+  "claim": "抓取时间东京时间12月13日早上7点14分",
+  "quote": "2026-12-13 07:14 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约百分之三（2.993%）",
+  "quote": "\"BTCUSDT\",\"priceChange\":\"1",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币涨幅（2.993%）",
+  "quote": "\"priceChangePercent\":\"2.993\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万八千美元（48007.62）",
+  "quote": "\"lastPrice\":\"48007.62000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约四万八千二百九十（48287.99）",
+  "quote": "\"highPrice\":\"48287.99000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约四万六千六百一十（46611.15）",
+  "quote": "\"lowPrice\":\"46611.15000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之二（1.957%）",
+  "quote": "\"priceChangePercent\":\"1.957\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百六十八美元（1467.97）",
+  "quote": "\"lastPrice\":\"1467.97000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千四百七十九（1479.44）",
+  "quote": "\"highPrice\":\"1479.44000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百四十（1439.80）",
+  "quote": "\"lowPrice\":\"1439.80000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是7",
+  "quote": "\"value\": \"7\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "周线收盘低于46492美元就连跌十周，打破2022年九周纪录",
+  "quote": "A Sunday close below $46,492 would mark 10 consecutive weekly losses for bitcoin, breaking the nine-week record set in 2022.",
+  "source": "coindesk_weekly_losing_streak_2026-12-11.md"
+ },
+ {
+  "claim": "比现价高了大约一千五百美元（计算得出：48007.62-46492=1515.62，原始数字之一）",
+  "quote": "\"lastPrice\":\"48007.62000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比现价高了大约一千五百美元（计算得出，原始数字之二46492）",
+  "quote": "A Sunday close below $46,492",
+  "source": "coindesk_weekly_losing_streak_2026-12-11.md"
+ },
+ {
+  "claim": "12月11日矿工7天平均每日收入历史最低，约每PH/s每天21.2美元",
+  "quote": "seven-day average daily mining revenue fell to a record low of $21.20 per petahash per second on December 11",
+  "source": "investing_bitcoin_rebounds_miner_distress.md"
+ },
+ {
+  "claim": "哈希价格比2022年熊市最低点低百分之六十三（63%）",
+  "quote": "hashprice falls 63% below its 2022 bear market lows",
+  "source": "theblock_daily_2026-12-12.md"
+ },
+ {
+  "claim": "MARA卖出13597枚比特币换约11亿美元，7.5亿美元还贷（13,597 / 1.1 billion / 750 million）",
+  "quote": "MARA Holdings (NASDAQ:MARA) disclosed selling 13,597 bitcoin after the third quarter, raising approximately $1.1 billion and allocating $750 million toward repaying bitcoin-backed loans.",
+  "source": "investing_bitcoin_rebounds_miner_distress.md"
+ },
+ {
+  "claim": "难度调整预计下调大约百分之六点四到六点九六（6.4%–6.96%）",
+  "quote": "An anticipated mining difficulty reduction of between 6.4% and 6.96%",
+  "source": "investing_bitcoin_rebounds_miner_distress.md"
+ }
+]

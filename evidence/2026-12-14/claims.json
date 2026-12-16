@@ -1,0 +1,127 @@
+[
+ {
+  "claim": "抓取时间东京时间12月14日早上7点14分",
+  "quote": "2026-12-14 07:14 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之零点六（-0.614%）",
+  "quote": "\"priceChangePercent\":\"-0.614\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万七千七百美元（47715.39）",
+  "quote": "\"lastPrice\":\"47715.39000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约四万八千七百五十（48745.12）",
+  "quote": "\"highPrice\":\"48745.12000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约四万七千四百（47405.13）",
+  "quote": "\"lowPrice\":\"47405.13000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之零点一（0.106%）",
+  "quote": "\"priceChangePercent\":\"0.106\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百七十美元（1469.64）",
+  "quote": "\"lastPrice\":\"1469.64000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千四百九十八（1497.80）",
+  "quote": "\"highPrice\":\"1497.80000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百五十二（1451.89）",
+  "quote": "\"lowPrice\":\"1451.89000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是7",
+  "quote": "\"value\": \"7\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期也是7（第二条记录）",
+  "quote": "\"value\": \"7\",\n\t\t\t\"value_classification\": \"Extreme Fear\",\n\t\t\t\"timestamp\": \"1797033600\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "这周开盘价大约四万六千四百二十八美元（46428.48）",
+  "quote": "[1796601600000,\"46428.48000000\"",
+  "source": "binance_btc_weekly_klines.json"
+ },
+ {
+  "claim": "现价比周开盘价高大约一千二百八十七美元（计算得出：47715.39-46428.48=1286.91）",
+  "quote": "\"lastPrice\":\"47715.39000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "超过300亿美元的比特币大约一周内转出量子易受攻击地址（$30 billion）",
+  "quote": "more than $30 billion in bitcoin moved out of quantum-vulnerable addresses in approximately one week, across more than 610,000 transactions",
+  "source": "investing_quantum_wallet_migration.md"
+ },
+ {
+  "claim": "超过61万笔交易（610,000）",
+  "quote": "across more than 610,000 transactions",
+  "source": "investing_quantum_wallet_migration.md"
+ },
+ {
+  "claim": "占比从百分之35.9降到百分之33",
+  "quote": "from 35.9% to 33%",
+  "source": "investing_quantum_wallet_migration.md"
+ },
+ {
+  "claim": "至少604431枚比特币由五个机构转出，大部分来自Binance和Upbit",
+  "quote": "Galaxy Research identified five entities responsible for transferring at least 604,431 bitcoin",
+  "source": "investing_quantum_wallet_migration.md"
+ },
+ {
+  "claim": "长期没动的比特币只有百分之三直接进了交易所（3%）",
+  "quote": "only 3% of the dormant bitcoin it traced directly reached exchanges",
+  "source": "investing_quantum_wallet_migration.md"
+ },
+ {
+  "claim": "大约147万枚以太坊排队退出质押（1.47 million）",
+  "quote": "About 1.47 million ETH, worth roughly $2.2 billion, was queued to exit staking on Sunday",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "退出要等大约25天11个小时",
+  "quote": "The wait stood at 25 days and 11 hours, while just 405,000 ETH was waiting to enter.",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "排队进入的只有40.5万枚（405,000）",
+  "quote": "while just 405,000 ETH was waiting to enter",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "10月初排队进入要等25天左右（Oct. 5, 25-day）",
+  "quote": "On Oct. 5, CoinDesk reported nearly 1.5 million ETH waiting to begin staking, with a similar 25-day delay.",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "Glamsterdam主网目标1月26日",
+  "quote": "Developers kept Jan. 26 as their mainnet target",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "东京时间12月16日凌晨4点12分上测试网（计算得出：12月15日19:12 UTC +9小时）",
+  "quote": "Tuesday, Dec. 15, at 19:12 UTC",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ },
+ {
+  "claim": "排队退出是排队进入的三倍多（计算得出：1.47 million / 405,000 ≈ 3.6）",
+  "quote": "About 1.47 million ETH, worth roughly $2.2 billion, was queued to exit staking on Sunday, according to Ethwatch. The wait stood at 25 days and 11 hours, while just 405,000 ETH was waiting to enter.",
+  "source": "coindesk_eth_staking_exit_queue.md"
+ }
+]

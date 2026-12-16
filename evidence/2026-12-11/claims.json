@@ -1,0 +1,117 @@
+[
+ {
+  "claim": "抓取时间东京时间12月11日早上7点12分",
+  "quote": "2026-12-11 07:12 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之五点六（-5.593%）",
+  "quote": "\"priceChangePercent\":\"-5.593\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万七千四百美元（47408.46）",
+  "quote": "\"lastPrice\":\"47408.46000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约五万零六百（50642.12）",
+  "quote": "\"highPrice\":\"50642.12000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约四万七千一百八十（47182.44）",
+  "quote": "\"lowPrice\":\"47182.44000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之三（-2.987%）",
+  "quote": "\"priceChangePercent\":\"-2.987\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百六十二美元（1461.78）",
+  "quote": "\"lastPrice\":\"1461.78000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千五百一十六（1516.37）",
+  "quote": "\"highPrice\":\"1516.37000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百四十六（1446.35）",
+  "quote": "\"lowPrice\":\"1446.35000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "11月整体物价比上个月降了0.1%",
+  "quote": "decreased 0.1 percent on a seasonally adjusted basis in November",
+  "source": "bls_cpi_release.md"
+ },
+ {
+  "claim": "汽油价格降了8.6%",
+  "quote": "fell 8.6 percent in November",
+  "source": "bls_cpi_release.md"
+ },
+ {
+  "claim": "和去年同期比物价涨了3.7%",
+  "quote": "The all items index rose 3.7 percent for the 12 months ending November",
+  "source": "bls_cpi_release.md"
+ },
+ {
+  "claim": "核心通胀一年涨了2.9%",
+  "quote": "The all items less food and energy index rose 2.9",
+  "source": "bls_cpi_release.md"
+ },
+ {
+  "claim": "美联储加息后一天公布（数据12月10日发布）",
+  "quote": "8:30 a.m. (ET) Thursday, December 10, 2026",
+  "source": "bls_cpi_release.md"
+ },
+ {
+  "claim": "美元指数涨到105.36",
+  "quote": "The U.S. dollar index (DXY) climbed to 105.36",
+  "source": "coindesk_live_dec10.md"
+ },
+ {
+  "claim": "2025年3月以来最高",
+  "quote": "its highest level since March 2025",
+  "source": "coindesk_live_dec10.md"
+ },
+ {
+  "claim": "美股三大指数跌了大约百分之二点六（2.6%）",
+  "quote": "all three major averages remain down about 2.6%",
+  "source": "coindesk_live_dec10.md"
+ },
+ {
+  "claim": "这个项目原本属于和Anthropic的450亿美元合同（$45 billion）",
+  "quote": "part of a $45 billion contract with AI giant Anthropic",
+  "source": "coindesk_nscale_pause.md"
+ },
+ {
+  "claim": "预计2027年第一季度融到资金后再复工",
+  "quote": "close in the first quarter of 2027",
+  "source": "coindesk_nscale_pause.md"
+ },
+ {
+  "claim": "纳斯达克100期货跌了1.5%",
+  "quote": "sending them lower by 1.5%",
+  "source": "coindesk_nscale_pause.md"
+ },
+ {
+  "claim": "比特币一度跌了2%多，到四万八千九百美元（48,900）",
+  "quote": "pushed bitcoin down more than 2% to $48,900",
+  "source": "coindesk_nscale_pause.md"
+ },
+ {
+  "claim": "东京时间12月10日上午11点23分宣布（由美东12月9日晚9点23分换算得出）",
+  "quote": "Published Dec 9, 2026, 9:23 p.m. EST",
+  "source": "coindesk_nscale_pause.md"
+ }
+]

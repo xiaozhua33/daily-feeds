@@ -1,0 +1,142 @@
+[
+ {
+  "claim": "抓取时间东京时间12月16日7:07（Binance）",
+  "quote": "2026-12-16 07:07 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "抓取时间东京时间12月16日7:06（alternative.me）",
+  "quote": "2026-12-16 07:06 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约2.7%（-2.676%）",
+  "quote": "\"priceChangePercent\":\"-2.676\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约45,180美元（45181.55）",
+  "quote": "\"lastPrice\":\"45181.55000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约46,450（46450.80）",
+  "quote": "\"highPrice\":\"46450.80000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低43,675",
+  "quote": "\"lowPrice\":\"43675.00000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约1.8%（-1.800%）",
+  "quote": "\"priceChangePercent\":\"-1.800\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约1,400美元（1399.57）",
+  "quote": "\"lastPrice\":\"1399.57000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约1,427（1426.71）",
+  "quote": "\"highPrice\":\"1426.71000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约1,351（1351.20）",
+  "quote": "\"lowPrice\":\"1351.20000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "PPI公布时间东京时间昨晚22:30（由美东12月15日8:30换算，计算得出）",
+  "quote": "8:30 a.m. (ET) Tuesday, December 15, 2026",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "11月PPI比上个月下降0.1%",
+  "quote": "The Producer Price Index for final demand fell 0.1 percent in November",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "比去年同期涨5.7%",
+  "quote": "final demand increased 5.7 percent for the 12 months ended in November",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "商品价格降了1.4%",
+  "quote": "1.4-percent decrease in the index for final demand goods",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "服务价格涨了0.5%",
+  "quote": "prices for final demand services moved up 0.5 percent",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "去掉食品、能源和贸易服务以后涨了0.4%，和10月一样",
+  "quote": "The index for final demand less foods, energy, and trade services rose 0.4 percent in November, \nthe same as in October",
+  "source": "bls_ppi_nov2026.md"
+ },
+ {
+  "claim": "路透调查的经济学家原本预期下降0.2%",
+  "quote": "Economists polled by Reuters had expected a 0.2% decline",
+  "source": "cointelegraph_ppi_bitcoin_below_45k.md"
+ },
+ {
+  "claim": "威廉姆斯说明年还需要进一步加息，才能把通胀压回2%",
+  "quote": "further rate hikes will be necessary next year to bring inflation down to the central bank’s 2% target",
+  "source": "coindesk_live_dec15.md"
+ },
+ {
+  "claim": "日本央行东京时间周五中午公布（美东12月17日晚10点换算，计算得出），预期从1.25%加到1.5%",
+  "quote": "Dec. 17, 10 p.m.: Bank of Japan interest rate decision est. 1.5% (Prev. 1.25%)",
+  "source": "coindesk_crypto_week_ahead_dec14.md"
+ },
+ {
+  "claim": "CertiK 12月15日发布年度报告",
+  "quote": "December 15, 2026",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "1月1日到12月14日记录850起事件",
+  "quote": "CertiK recorded 850 Web3 security incidents and $9,615,728,882 in gross losses from January 1 through December 14, 2026",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "损失大约96.2亿美元（9.62 billion）",
+  "quote": "Web3 security losses reached a record $9.62 billion across 850 incidents",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "比2025年全年的38.6亿美元多了149.3%",
+  "quote": "Losses exceeded the full-year 2025 total of $3.86 billion by 149.3%",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "10月29日Binance被盗占大约三分之二",
+  "quote": "The October 29 Binance incident accounted for approximately two-thirds of total losses",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "大部分资金在大约20分钟内被转走",
+  "quote": "Most of the funds left within about 20 minutes",
+  "source": "certik_hack3d_2026_report.md"
+ },
+ {
+  "claim": "超过33亿美元的被盗资产被冻结或退回（公开版）",
+  "quote": "More than $3.3 billion in stolen assets was frozen or returned",
+  "source": "certik_hack3d_2026_report.md"
+ }
+]

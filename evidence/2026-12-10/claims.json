@@ -1,0 +1,97 @@
+[
+ {
+  "claim": "抓取时间东京时间12月10日早上7点07分",
+  "quote": "2026-12-10 07:07 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约百分之五点九（5.934%）",
+  "quote": "\"priceChangePercent\":\"5.934\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约五万零一百四十美元（50145.31）",
+  "quote": "\"lastPrice\":\"50145.31000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约五万一千一百（51100.24）",
+  "quote": "\"highPrice\":\"51100.24000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约四万六千八百三十（46830.64）",
+  "quote": "\"lowPrice\":\"46830.64000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约百分之五点一（5.112%）",
+  "quote": "\"priceChangePercent\":\"5.112\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千五百零五美元（1505.45）",
+  "quote": "\"lastPrice\":\"1505.45000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千五百四十二（1541.74）",
+  "quote": "\"highPrice\":\"1541.74000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百零三（1402.65）",
+  "quote": "\"lowPrice\":\"1402.65000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期是7",
+  "quote": "\"value\": \"7\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "12比0全票通过",
+  "quote": "approved the following statement for release by a 12-0 vote",
+  "source": "fed_fomc_statement_20261209.md"
+ },
+ {
+  "claim": "利率区间上调0.25个百分点（1/4）到百分之四到四点二五",
+  "quote": "raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "source": "fed_fomc_statement_20261209.md"
+ },
+ {
+  "claim": "美国东部时间下午两点发布，换算成东京时间12月10日凌晨4点（计算得出：EST+14小时）",
+  "quote": "For release at 2:00 p.m. EST",
+  "source": "fed_fomc_statement_20261209.md"
+ },
+ {
+  "claim": "点阵图中位数显示2027年再加息50个基点，将近一半官员认为要75个基点",
+  "quote": "The median projection of “dots” is for 50 basis points of rate hikes in 2027, though nearly half of the Fed members see 75 basis points of hikes.",
+  "source": "coindesk_fed_live.md"
+ },
+ {
+  "claim": "比特币一度跌回五万以下，后来回到五万上方（50,000）",
+  "quote": "Bitcoin fell back below $50,000 following the Fed news, but rallied late alongside stocks to just above $50,000 as equity markets closed.",
+  "source": "coindesk_fed_live.md"
+ },
+ {
+  "claim": "需要13台联网的量子计算机",
+  "quote": "say it'd take 13 quantum computers operating in parallel and powered by technology and computational capabilities that have yet to be developed to crack a single bitcoin private key",
+  "source": "cnbc_google_quantum.md"
+ },
+ {
+  "claim": "重新站上五万美元，是12月4日以来第一次",
+  "quote": "Bitcoin reclaimed the $50,000 level for the first time since Dec. 4.",
+  "source": "cnbc_google_quantum.md"
+ },
+ {
+  "claim": "正式提案预计2027年1月底前出来",
+  "quote": "with formal proposals expected by the end of January 2027",
+  "source": "cnbc_google_quantum.md"
+ }
+]

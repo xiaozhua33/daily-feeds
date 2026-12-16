@@ -1,0 +1,127 @@
+[
+ {
+  "claim": "抓取时间东京时间12月15日早上7点13分",
+  "quote": "2026-12-15 07:13 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约百分之三（-2.964%）",
+  "quote": "\"priceChangePercent\":\"-2.964\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约四万六千三百美元（46329.52）",
+  "quote": "\"lastPrice\":\"46329.52000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约四万八千零三十（48032.47）",
+  "quote": "\"highPrice\":\"48032.47000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低四万六千一百五十（46150.00）",
+  "quote": "\"lowPrice\":\"46150.00000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约百分之三点三（-3.271%）",
+  "quote": "\"priceChangePercent\":\"-3.271\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约一千四百二十美元（1421.99）",
+  "quote": "\"lastPrice\":\"1421.99000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约一千四百九十（1490.31）",
+  "quote": "\"highPrice\":\"1490.31000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约一千四百一十五（1414.73）",
+  "quote": "\"lowPrice\":\"1414.73000000\"",
+  "source": "binance_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "前一期是7",
+  "quote": "\"value\": \"7\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "上一周开盘大约46428、收盘大约47601（46428.48 / 47601.21），收高于开，连跌停在九周（九周为结合前几期早报的计算/推断）",
+  "quote": "\"46428.48000000\",\"51100.24000000\",\"45649.23000000\",\"47601.21000000\"",
+  "source": "binance_btc_weekly_klines.json"
+ },
+ {
+  "claim": "新的一周又跌回开盘价下面（开盘47601.21，当前46293.46，计算得出）",
+  "quote": "\"47601.21000000\",\"48031.87000000\",\"46150.00000000\",\"46293.46000000\"",
+  "source": "binance_btc_weekly_klines.json"
+ },
+ {
+  "claim": "利率要回到百分之二目标",
+  "quote": "bring inflation back to the central bank's 2% target",
+  "source": "yahoo_bitcoin_below_47000_fed_hikes.md"
+ },
+ {
+  "claim": "美联储上周加息一次（25个基点），点阵图显示明年至少还要再加两次",
+  "quote": "The Federal Reserve raised rates by 25 basis points last week and released its dot plot projection, pointing to at least two more hikes next year",
+  "source": "yahoo_bitcoin_below_47000_fed_hikes.md"
+ },
+ {
+  "claim": "Polymarket押明年加息两次约百分之35、三次约百分之22",
+  "quote": "Polymarket bettors placed a 35% chance on two rate increases in 2027, and 22% believe that three are on the table",
+  "source": "yahoo_bitcoin_below_47000_fed_hikes.md"
+ },
+ {
+  "claim": "比特币跌破四万七千美元（47,000）",
+  "quote": "trading below $47,000",
+  "source": "yahoo_bitcoin_below_47000_fed_hikes.md"
+ },
+ {
+  "claim": "今年以来跌了大约百分之46",
+  "quote": "the token is down 46% year to date",
+  "source": "yahoo_bitcoin_below_47000_fed_hikes.md"
+ },
+ {
+  "claim": "美国PPI东京时间今晚10点半（美东12月15日8:30，计算得出）",
+  "quote": "Dec. 15, 8:30 a.m.: U.S. PPI MoM for November",
+  "source": "coindesk_crypto_week_ahead_dec14.md"
+ },
+ {
+  "claim": "日本央行决定东京时间周五中午12点（美东12月17日晚10点，计算得出）",
+  "quote": "Dec. 17, 10 p.m.: Bank of Japan interest rate decision est. 1.5% (Prev. 1.25%)",
+  "source": "coindesk_crypto_week_ahead_dec14.md"
+ },
+ {
+  "claim": "三家都预期加息四分之一个百分点（25个基点）",
+  "quote": "All three are expected to increase rates by 25 basis points",
+  "source": "coindesk_crypto_week_ahead_dec14.md"
+ },
+ {
+  "claim": "Trezor博客12月14日更新",
+  "quote": "Updated 14 December, 2026",
+  "source": "trezor_blog_skladon_breach.md"
+ },
+ {
+  "claim": "一共影响114133名客户",
+  "quote": "In total, 114,133 customers are affected",
+  "source": "trezor_blog_skladon_breach.md"
+ },
+ {
+  "claim": "10169人是11月8日到12月4日下的单",
+  "quote": "10,169 customers who ordered between 8 November and 4 December 2026",
+  "source": "trezor_blog_skladon_breach.md"
+ },
+ {
+  "claim": "103964条旧订单，大多是2021年的",
+  "quote": "103,964 older orders, mostly from 2021",
+  "source": "trezor_blog_skladon_breach.md"
+ }
+]

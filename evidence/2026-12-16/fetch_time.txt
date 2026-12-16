@@ -1,0 +1,2 @@
+Binance ticker fetched 2026-12-16 07:07 JST via data-api.binance.vision (api.binance.com returned 451 restricted location)
+alternative.me fetched 2026-12-16 07:06 JST
