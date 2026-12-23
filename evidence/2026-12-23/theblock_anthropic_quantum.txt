@@ -1,0 +1,47 @@
+# Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes | The Block
+URL: https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611
+Published: 2026-12-22
+Author: Kyle Baird
+
+Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes | The Block
+
+# Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+
+Claude built 12 "experimental" ledgers to see how much of Zcash's privacy features could survive a quantum transition.
+
+By Kyle Baird • Edited by Yogita Khatri (ykhatri@theblock.co)
+
+Ecosystems• December 22, 2026, 4:25PM EST
+
+UPDATED: December 22, 2026, 4:28PM EST
+
+#### Quick Take
+
+- Zcash jumped from around $600 to $750 after Anthropic published research on how the network could protect itself against quantum attacks.
+- A separate note found potential flaws in a proposed Bitcoin quantum security upgrade and suggested ways to fix them.
+
+Zcash's native ZEC token jumped by 25% on Tuesday after Anthropic published a massive repository of cryptography research notes containing entries for Zcash and Bitcoin.
+
+ZEC spiked from around $600 to as high as $750 shortly after the research surfaced. Bitcoin saw a smaller 5% gain to reclaim the $47,500 level.
+
+Zcash Zcash (ZEC) vs Bitcoin Bitcoin (BTC) price chart 24H. Image: The Block.
+
+> "Zcash runs perhaps the most sophisticated cryptography ever deployed. Anyone can check that a shielded payment is valid without learning who paid, who was paid, or how much. 
+
+Claude research notes from Anthropic GitHub
+
+Claude put together 12 "experimental" versions of a Zcash ledger using different cryptographic techniques to try and assess how the network's privacy and scaling features would function under post-quantum schemes. It notes that while much of that functionality could be retained, there were several trade-offs in regard to privacy vs. security that still had to be worked out.
+
+## Bitcoin quantum upgrade
+
+A separate note analyzed a post-quantum upgrade proposed by Bitcoin developer Antoine Poinsot and a handful of other collaborators that would allow users to keep quantum-resistant backup keys while continuing to use the current signature scheme for everyday transactions.
+
+However, the research pointed out a few potential problems with the proposal, including a loophole that would allow wallets to keep using quantum-vulnerable signatures after they are supposed to be phased out. It also offers potential fixes and takes a look at how to make quantum-resistant Bitcoin transactions take up less block space.
+
+The two notes made up a small part of the more than 200 entries covering cryptography and mathematics. The Block did not find any mention of any other cryptocurrencies.
+
+Anthropic described them as "rough notes and working ideas" meant to "advance the discussion of cryptography." 
+
+© 2026 The Block. All Rights Reserved. This content is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.
+
+© 2026 the block. all rights reserved.

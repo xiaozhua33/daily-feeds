@@ -1,0 +1,75 @@
+Page image: https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg
+
+Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows
+
+Written by 
+
+Zoltan Vardai
+
+, staff writer
+
+Edited by 
+
+Yohan Yun
+
+, staff editor
+
+Written by 
+
+Zoltan Vardai
+
+Edited by 
+
+# Bitcoin slips below $46k after $900M in weekly ETF outflows
+
+Markets Published Dec 21, 2026
+
+Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.
+
+## Summary Hide Show 
+
+- Bitcoin fell 1.4% to $45,936 after US spot Bitcoin ETFs recorded roughly $902 million in net outflows last week.
+- Spot Ether ETFs posted $47.8 million in net inflows, ending an 11-week outflow streak.
+- Asian stocks rose as AI optimism strengthened ahead of Anthropic’s Nasdaq-100 inclusion.
+
+AI-generated, editor-reviewed
+
+Bitcoin slipped below $46,000 on Monday following a week of heavy outflows from US spot Bitcoin exchange-traded funds.
+
+Bitcoin (BTC) fell 1.4% to $45,936 in the 24 hours to 7:15 a.m. UTC, after US spot Bitcoin ETFs recorded roughly $902 million in net outflows last week, according to SoSoValue data.
+
+The funds recorded $12.6 million in net inflows on Friday, ending a six-session streak of withdrawals totaling about $1.15 billion.
+
+Meanwhile, US spot Ether ETFs ended an 11-week outflow streak, posting $47.8 million in net inflows. Ether (ETH) fell 1.7% on Monday to $1,521, but remained up 2.66% over the past seven days.
+
+The mixed ETF flows come ahead of a holiday-shortened trading week, with investors awaiting US inflation data on Wednesday and a multibillion-dollar Bitcoin options expiry on Christmas Day.
+
+## AI stocks rebound ahead of Anthropic’s Nasdaq-100 inclusion
+
+Asian equities extended a recovery in global technology stocks on Monday. Japan’s Nikkei 225 rose 1.5% and Taiwan’s benchmark Weighted Index gained 2.8%.
+
+The gains followed Friday’s rally in US equities, with the S&P 500 and Nasdaq-100 each rising 1.5% amid renewed optimism over artificial intelligence investments.
+
+Anthropic shares surged 12.8% on Friday to close at $155, extending their weekly gains to over 27%, as investors positioned for the AI company’s inclusion in the Nasdaq-100 index, scheduled for Monday before the US market opens. Funds tracking the Nasdaq-100 must adjust their portfolios to reflect changes to the Index’s composition.
+
+Kyle Rodda, senior financial market analyst at Capital.com, described the rebound as a “Santa rally,” driven by improving sentiment around AI investments and upbeat revenue reports from some frontier AI companies.
+
+However, he said that the stock recovery may be cut short, after the US Senate unanimously passed a package of tighter semiconductor export controls targeting China on Sunday.
+
+“The move to restrict chips to China could water down the recovery in global equities, and maybe start the new trading week on a weaker footing,” Rodda told Cointelegraph.
+
+## Markets await Wednesday’s PCE inflation print for interest rate signals
+
+The US Bureau of Economic Analysis is scheduled to release its November Personal Consumption Expenditures (PCE) price index, the Federal Reserve’s preferred inflation gauge, on Wednesday.
+
+The headline PCE index is expected to increase 0.1% month-over-month and 3.7% year-over-year, according to the consensus estimates published by the CME Group. Annual core PCE inflation is expected to rise to 3.4% from 3.3% in October.
+
+Rodda said that global markets will likely wind down heading into the holiday period, but added that uncertainty over global monetary policy and the direction of US interest rates will weigh on investor sentiment leading into the new year.
+
+Market participants are currently pricing in about an 83% chance of a 25-basis-point interest rate hike at the Fed’s next rate decision on Jan. 27, according to the CME Group’s FedWatch tool.
+
+US stock markets will close early on Thursday and remain shut on Christmas Day, while cryptocurrency markets will continue trading throughout the holiday.
+
+About $9.5 billion in Bitcoin options are due to expire on Deribit on Friday, including $5.5 billion in calls and $4 billion in puts, marking the exchange’s largest upcoming Bitcoin options expiry.
+
+© Cointelegraph 2013 - 2026

@@ -1,0 +1,117 @@
+[
+ {
+  "claim": "抓取时间东京时间12月18日7:08（Binance、alternative.me）",
+  "quote": "2026-12-18 07:08 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时涨了大约4.0%（计算：4.048四舍五入）",
+  "quote": "\"priceChangePercent\":\"4.048\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约45800美元（计算：45798.99取整）",
+  "quote": "\"lastPrice\":\"45798.99000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最高大约46490（计算：46493.32取整）",
+  "quote": "\"highPrice\":\"46493.32000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低大约43760（计算：43762.17取整）",
+  "quote": "\"lowPrice\":\"43762.17000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊涨了大约10.1%（计算：10.133四舍五入）",
+  "quote": "\"priceChangePercent\":\"10.133\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约1489美元（计算：1488.60取整）",
+  "quote": "\"lastPrice\":\"1488.60000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约1509（计算：1508.54取整）",
+  "quote": "\"highPrice\":\"1508.54000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低1350（计算：1350.01取整）",
+  "quote": "\"lowPrice\":\"1350.01000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新一期是8",
+  "quote": "\"value\": \"8\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "以太坊从周三低点大约1303美元涨到周四1488美元",
+  "quote": "ETH rose from $1,303 at midday Wednesday to $1,488",
+  "source": "coinmarketcap_eth_jumps_11pct.md"
+ },
+ {
+  "claim": "涨了14%",
+  "quote": "Ethereum climbed 14% from Wednesday's low to $1,488 on Thursday",
+  "source": "coinmarketcap_eth_jumps_11pct.md"
+ },
+ {
+  "claim": "空单亏了9980万美元，多单亏了3060万美元（计算：99.8 million、30.6 million换算）",
+  "quote": "Traders lost $99.8 million on short bets against ETH over 24 hours, against $30.6 million on long bets",
+  "source": "coinmarketcap_eth_jumps_11pct.md"
+ },
+ {
+  "claim": "发帖前已经从低点涨了8%",
+  "quote": "By then ETH had already risen 8% from its low",
+  "source": "coinmarketcap_eth_jumps_11pct.md"
+ },
+ {
+  "claim": "市值大约1794亿美元，超过USDT的1715亿美元（计算：179.4 billion、171.5 billion换算）",
+  "quote": "market value to about $179.4 billion, back above the $171.5 billion of Tether",
+  "source": "coinmarketcap_eth_jumps_11pct.md"
+ },
+ {
+  "claim": "英国央行宣布利率不变，还是4%",
+  "quote": "Today, we voted to hold interest rates at 4%",
+  "source": "boe_bank_rate_decision_dec2026.md"
+ },
+ {
+  "claim": "英国央行12月17日宣布",
+  "quote": "Published on 17 December 2026",
+  "source": "boe_bank_rate_decision_dec2026.md"
+ },
+ {
+  "claim": "下一次决定在2027年2月4日",
+  "quote": "Next due: 4 February 2027",
+  "source": "boe_bank_rate_decision_dec2026.md"
+ },
+ {
+  "claim": "70位经济学家全都预期加息",
+  "quote": "All 70 economists surveyed by Reuters",
+  "source": "fxstreet_boj_preview.md"
+ },
+ {
+  "claim": "利率从1.25%提高到1.50%",
+  "quote": "from 1.25% to 1.50%",
+  "source": "fxstreet_boj_preview.md"
+ },
+ {
+  "claim": "最快今天东京时间中午12点左右公布（计算：FXStreet所列03:00按格林尼治时间加9小时）",
+  "quote": "Next release: Fri Dec 18, 2026 03:00",
+  "source": "fxstreet_boj_preview.md"
+ },
+ {
+  "claim": "植田对2027年加息节奏的说法是关注重点",
+  "quote": "Ueda's guidance on the pace of monetary tightening in 2027",
+  "source": "fxstreet_boj_preview.md"
+ }
+]

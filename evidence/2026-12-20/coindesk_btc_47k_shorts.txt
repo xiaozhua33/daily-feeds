@@ -1,0 +1,52 @@
+# Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts
+URL: https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts
+Published: 2026-12-19
+Author: Francisco Rodrigues
+
+Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts
+
+# Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts
+
+## Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.
+
+By Francisco Rodrigues
+
+Updated Dec 19, 2026, 12:08 p.m. EST Published Dec 19, 2026, 7:39 a.m. EST
+
+Enlarge image
+
+Close
+
+Summary
+
+- The crypto market rally erased $313 million in short bets as bitcoin cleared $47,000 and ether rose 8.5%.
+- Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%.
+- Spot ETFs saw net inflows, including $12.6 million into BTC funds and $43 million into ETH funds.
+
+Bitcoin BTC$46,105.12 rose more than 6% over the past 24 hours to trade above $47,000 on Saturday as a broad crypto market recovery wiped out more than $313 million in bets against the two largest digital assets.
+
+Some $171.6 million in bitcoin shorts and $141.8 million in ether shorts were liquidated over the period, accounting for 78% and 85% of each cryptocurrency’s respective liquidations, according to CoinGlass data.
+
+The rally, however, saw traders take different approaches to the two largest cryptocurrencies, with outstanding bitcoin futures positions falling as prices recovered while traders added to their ether exposure.
+
+Ether ETH$1,560.95 rose 8.5% to $1,565, while Solana’s SOL and dogecoin DOGE$0.05004 both gained more than 9% in the relief rally. The broader CoinDesk 20 (CD20) index is up 6.6%.
+
+## Bitcoin shorts retreat
+
+Blockchain analytics firm Glassnode had warned Friday that open interest was approaching 3% of bitcoin’s market capitalization.
+
+“Bitcoin leverage is high for a market this size,” the firm said, adding that “moves in either direction will likely be amplified significantly.”
+
+Bitcoin futures open interest, or the value of outstanding derivatives contracts, stood at $36.8 billion shortly before noon UTC. CoinGlass data puts that at 3.9% of bitcoin’s market cap, higher than Glassnode’s figure. Measured in BTC to strip out the impact of rising prices, open interest fell 1.74%, according to CoinGlass.
+
+Ether’s open interest stood at $21.2 billion, rising 0.71% when measured in ETH.
+
+The divergence suggests short covering played a greater role in bitcoin’s recovery. Traders betting against the cryptocurrency are forced to buy back their positions as prices rise and their collateral runs out, adding to buying pressure.
+
+Chartered market technician Aksel Kibar said Saturday it was “highly possible” bitcoin was setting the stage for a rebound toward 55,000-60,000 “as a re-test of the broken support,” or a return to the level that acted as a price floor before bitcoin fell through it.
+
+The recovery comes after U.S. spot bitcoin exchange-traded funds attracted $12.6 million on Friday, snapping a six-session outflow streak that saw investors pull around $1.15 billion.
+
+Spot ether ETFs, meanwhile, attracted another $43 million after taking in $49.2 million on Thursday. That brought their weekly flows to a net positive after an 11-week outflow streak, according to SoSoValue data.
+
+© 2026 CoinDesk, Inc.

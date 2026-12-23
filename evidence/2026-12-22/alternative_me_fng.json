@@ -1,0 +1,19 @@
+{
+	"name": "Fear and Greed Index",
+	"data": [
+		{
+			"value": "14",
+			"value_classification": "Extreme Fear",
+			"timestamp": "1797811200",
+			"time_until_update": "6692"
+		},
+		{
+			"value": "13",
+			"value_classification": "Extreme Fear",
+			"timestamp": "1797724800"
+		}
+	],
+	"metadata": {
+		"error": null
+	}
+}

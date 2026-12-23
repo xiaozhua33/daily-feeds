@@ -1,0 +1,38 @@
+# Bitcoin Rallies After Anthropic Research on Quantum Threat | Stock Market News
+URL: https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html
+Published: 2026-12-22
+Author: Bloomberg
+
+Bitcoin Rallies After Anthropic Research on Quantum Threat | Stock Market News
+
+# Bitcoin Rallies After Anthropic Research on Quantum Threat
+
+## Bitcoin rallied after Anthropic published research on GitHub — a popular collaboration platform for software platform developers — examining how digital wallets could withstand the threat of quantum computing.
+
+Bloomberg
+
+Published 23 Dec 2026, 03:17 AM IST
+
+Bitcoin Rallies After Anthropic Research on Quantum Threat
+
+(Bloomberg) -- Bitcoin rallied after Anthropic published research on GitHub — a popular collaboration platform for software platform developers — examining how digital wallets could withstand the threat of quantum computing. 
+
+The largest cryptocurrency jumped as much as 5.7% to around $47,400 in afternoon trading in New York. Zcash jumped as much as 19%. 
+
+“BTC and ZEC are spiking off of Anthropic publishing a GitHub repo of working notes on cryptography research,” said Shiliang Tang, managing partner of Monarq Asset Management. “Traders are reading that as a leading AI lab treating quantum-proofing these networks as live engineering work.”
+
+Bitcoin tumbled in December after US intelligence officials and some of the world’s biggest technology companies urged an accelerated shift to quantum-resistant cryptography, following a series of AI-assisted discoveries. Bitcoin subsequently tumbled below $41,000 for the first time in nearly three years.
+
+While US officials have said the recent advances pose no immediate, widespread threat to existing cryptographic systems, the developments have injected fresh urgency into efforts to upgrade Bitcoin’s defenses. The cryptocurrency’s decentralized governance, long championed by its proponents as a strength, complicates efforts to agree on and implement such changes.
+
+“It seems that they are trying to help with schemes to protect against future attacks,” said Mert Mumtaz, co-founder and chief executive officer of blockchain infrastructure project Helius. “AI can be used for offense but it can also be used for defense! They are also recognizing that Zcash has deployed the most sophisticated cryptography, in their own words, which most of us already believed.”
+
+--With assistance from Sidhartha Shukla.
+
+(An earlier updated corrected the price.)
+
+More stories like this are available on bloomberg.com
+
+©2026 Bloomberg L.P.
+
+Copyright© 2026 HT Digital Streams Limited. All Rights Reserved.

@@ -1,0 +1,92 @@
+[
+ {
+  "claim": "抓取时间东京时间12月17日7:06（Binance、alternative.me）",
+  "quote": "2026-12-17 07:06 JST",
+  "source": "fetch_time.txt"
+ },
+ {
+  "claim": "比特币过去24小时跌了大约2.6%（计算：-2.573%四舍五入）",
+  "quote": "\"priceChangePercent\":\"-2.573\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币现在大约44030美元（计算：44031.51取整）",
+  "quote": "\"lastPrice\":\"44031.51000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币这一天最高大约45390（计算：45387.15取整）",
+  "quote": "\"highPrice\":\"45387.15000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "比特币最低42507",
+  "quote": "\"lowPrice\":\"42507.00000000\"",
+  "source": "binance_btc_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊跌了大约3.5%（计算：-3.473%四舍五入）",
+  "quote": "\"priceChangePercent\":\"-3.473\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊现在大约1351美元（计算：1351.44取整）",
+  "quote": "\"lastPrice\":\"1351.44000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最高大约1415（计算：1414.79取整）",
+  "quote": "\"highPrice\":\"1414.79000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "以太坊最低大约1305（计算：1304.55取整）",
+  "quote": "\"lowPrice\":\"1304.55000000\"",
+  "source": "binance_eth_ticker_24hr.json"
+ },
+ {
+  "claim": "恐贪指数最新是6",
+  "quote": "\"value\": \"6\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "恐贪指数前一期是5",
+  "quote": "\"value\": \"5\"",
+  "source": "alternative_me_fng.json"
+ },
+ {
+  "claim": "比特币周三一度跌到2024年2月以来最低",
+  "quote": "falling on Wednesday to its lowest level since February 2024",
+  "source": "cointelegraph_btc_below_43k_etf_outflows.md"
+ },
+ {
+  "claim": "今年以来跌了超过51%",
+  "quote": "bringing its losses since the start of the year to more than 51%",
+  "source": "cointelegraph_btc_below_43k_etf_outflows.md"
+ },
+ {
+  "claim": "周二被撤走2.508亿美元，四个交易日一共约7.78亿美元（计算：777.8百万取整）",
+  "quote": "Investors pulled $250.8 million from US spot Bitcoin ETFs on Tuesday, bringing total net withdrawals over the past four trading days to $777.8 million, according to Farside Investors.",
+  "source": "cointelegraph_btc_below_43k_etf_outflows.md"
+ },
+ {
+  "claim": "70位经济学家全部预期日本央行周五加息0.25个百分点到1.5%（25个基点=0.25个百分点，计算换算）",
+  "quote": "all 70 economists polled by Reuters expect the nation’s central bank to raise its benchmark interest rate by 25 basis points to 1.5% on Friday",
+  "source": "cointelegraph_btc_below_43k_etf_outflows.md"
+ },
+ {
+  "claim": "英国央行12月15日发布最终规则",
+  "quote": "15 December 2026",
+  "source": "boe_final_systemic_stablecoins_ps.md"
+ },
+ {
+  "claim": "发行量上限起步是400亿英镑",
+  "quote": "initially set at £40 billion",
+  "source": "boe_final_systemic_stablecoins_ps.md"
+ },
+ {
+  "claim": "储备至少30%存在英国央行，最多70%可以是短期英国国债",
+  "quote": "eligible short-term UK government debt securities of up to 70% and deposits at the Bank of at least 30%",
+  "source": "boe_final_systemic_stablecoins_ps.md"
+ }
+]

@@ -1,0 +1,52 @@
+# Coinbase Drops Identity Verification Provider After Customer Data Breach - Decrypt
+URL: https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach
+Published: 2026-12-18
+Author: Jose Antonio Lanz
+
+Coinbase Drops Identity Verification Provider After Customer Data Breach - Decrypt
+
+# Coinbase Drops Identity Verification Provider After Customer Data Breach
+
+## Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.
+
+By Jose Antonio Lanz
+
+Edited by Guillermo Jimenez
+
+Dec 18, 2026 3 min read
+
+Coinbase. Image: Decrypt
+
+#### In brief
+
+- Coinbase has notified customers affected by a security breach at identity verification provider AU10TIX.
+- The exchange says no customer funds, login credentials, Social Security numbers, or banking information were compromised.
+- AU10TIX detected unauthorized access to its systems on November 25 and says it fixed the vulnerability within hours.
+
+Crypto exchange Coinbase has cut ties with identity verification provider Au10tix following a security breach that affected an undisclosed number of its customers, the company announced Friday.
+
+“The incident was limited to Au10tix’s systems and involved some Coinbase customer data, as well as data associated with other Au10tix clients,” Coinbase Support said on X. “All relevant customers have been contacted directly with information on how they’re impacted.”
+
+The exchange said its own systems and customer funds remain secure, and that no Social Security numbers, payment or banking information, or login credentials were accessed. It did not publicly specify which types of personal information were compromised or how many customers were affected.
+
+> We’ve notified a small group of customers about a security incident at one of our third-party identity verification providers, Au10tix. Notices have been sent directly to potentially impacted customers.
+> 
+> The incident was limited to Au10tix’s systems and involved some Coinbase…
+> 
+> — Coinbase Support (@CoinbaseSupport) December 18, 2026
+
+“We take these situations seriously and hold all vendors to a high security standard, and will not continue business with any vendor that cannot uphold the trust our customers provide to us,” Coinbase said.
+
+Au10tix, an Israeli identity verification company, helps businesses conduct know-your-customer (KYC) checks, which typically involve processing sensitive information such as government-issued identification documents and photographs of customers' faces. It’s the same service provider for X.
+
+In a December 5 disclosure, Au10tix said it had discovered unauthorized access to identity verification data on November 25. An attacker exploited a vulnerability in its platform to access information belonging to multiple client organizations.
+
+The company claims to have patched the vulnerability within hours and said it hired an independent cybersecurity firm to investigate the incident and verify the effectiveness of its security measures.
+
+It's the second time in less than two months that Coinbase has disclosed a security incident involving one of its vendors. In October, the exchange confirmed that a breach at analytics provider Amplitude had exposed contact information belonging to a small subset of its customers.
+
+Coinbase also suffered a much larger data breach disclosed in May 2025, affecting nearly 70,000 users after criminals bribed overseas customer support agents to obtain personal information. The exchange refused to pay a $20 million ransom, offering the same amount as a reward for information leading to the criminals’ arrest and conviction.
+
+Coinbase said it has taken additional measures to protect customer information still in Au10tix’s possession and has already transferred its identity verification operations to another provider. The exchange has not publicly named its replacement.
+
+© 2026 Decrypt Media, Inc. All rights reserved

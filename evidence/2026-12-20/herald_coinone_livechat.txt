@@ -1,0 +1,36 @@
+# Coinone suspends live chat after admin impersonation attempt - The Herald Business
+URL: https://biz.heraldcorp.com/article/10974764
+Published: 2026-12-19
+Author: Kyoung Ye-eun
+
+Coinone suspends live chat after admin impersonation attempt - The Herald Business
+
+# Coinone suspends live chat after admin impersonation attempt
+
+by Kyoung Ye-eun
+
+Published : Dec. 19, 2026 - 15:54:28 
+
+Messages prompted users to verify logins, citing overseas access alerts
+
+Coinone says system was not breached; profile customization feature exploited
+
+Coinone suspended its live chat feature Saturday and launched an inspection. [Coinone website capture]
+
+Messages urging users to verify their login credentials — suspected to be part of an attempt to seize administrator account privileges — appeared in succession on the live chat service of digital asset exchange Coinone. The exchange suspended the chat service and said the incident was not a system hack but an impersonation attempt that exploited a profile customization feature.
+
+According to the digital asset industry, Coinone shut down its live chat service at around 1:13 p.m. Saturday. The exchange said in a notice that it had begun an inspection "to improve the service structure and strengthen message security."
+
+Reports emerged in investor communities that day that messages had been posted in the live chat room under an account named "Coinone Security Center," claiming that a login attempt from an overseas PC had been detected and prompting users to authenticate their accounts. The account appeared to carry a verification badge suggesting it was official, raising questions over whether administrator privileges for the chat service had been compromised.
+
+Coinone said the episode was "an attempt to impersonate an administrator using the chat service's profile customization feature, and does not constitute a breach of our systems," adding that it was "improving the service structure to prevent similar incidents from recurring." No damages linked to the messages have been confirmed so far, and Coinone said it would continue to monitor the situation.
+
+Coinone's live chat service is a feature built into the exchange's chart screen that allows users to communicate with one another and share investment-related information. Under its terms of use, Coinone explicitly lists impersonating employees or affiliates and attempting to collect personal information as grounds for a permanent ban from the chat service.
+
+Coinone said the chat service runs on an external software-as-a-service solution, and that exchange accounts and assets are managed separately from the chat system and remain secure. The chat service is expected to be restored without a separate notice once the inspection is complete.
+
+ kyoung@heraldcorp.com 
+
+by Kyoung Ye-eun
+
+Copyright Herald Corporation. All Rights Reserved.

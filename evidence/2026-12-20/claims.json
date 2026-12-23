@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约2.5%（由2.463%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\": \"2.463\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币当前价格约47104美元（由47103.89四舍五入计算得出）",
+    "quote": "\"lastPrice\": \"47103.89000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高47478美元",
+    "quote": "\"highPrice\": \"47478.00000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约45556美元（由45555.56四舍五入计算得出）",
+    "quote": "\"lowPrice\": \"45555.56000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约2.0%（由2.000%计算得出）",
+    "quote": "\"priceChangePercent\": \"2.000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊当前价格约1558美元（由1557.90四舍五入计算得出）",
+    "quote": "\"lastPrice\": \"1557.90000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1590美元（由1589.97四舍五入计算得出）",
+    "quote": "\"highPrice\": \"1589.97000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1509美元（由1509.45四舍五入计算得出）",
+    "quote": "\"lowPrice\": \"1509.45000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是12",
+    "quote": "\"value\": \"12\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是10",
+    "quote": "\"value\": \"10\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "周六（12月19日）比特币站上47000美元，比特币和以太坊空单合计爆仓超过3.13亿美元",
+    "quote": "Bitcoin BTC$46,105.12 rose more than 6% over the past 24 hours to trade above $47,000 on Saturday as a broad crypto market recovery wiped out more than $313 million in bets against the two largest digital assets.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "比特币空单爆仓1.716亿美元、以太坊空单爆仓1.418亿美元，分别占各自总爆仓额的78%和85%",
+    "quote": "Some $171.6 million in bitcoin shorts and $141.8 million in ether shorts were liquidated over the period, accounting for 78% and 85% of each cryptocurrency’s respective liquidations, according to CoinGlass data.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "按币本位算，比特币期货持仓量下降了1.74%",
+    "quote": "Measured in BTC to strip out the impact of rising prices, open interest fell 1.74%, according to CoinGlass.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "按币本位算，以太坊期货持仓量上升了0.71%",
+    "quote": "Ether’s open interest stood at $21.2 billion, rising 0.71% when measured in ETH.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "美国现货比特币ETF周五净流入1260万美元，结束了连续6个交易日累计约11.5亿美元的净流出",
+    "quote": "The recovery comes after U.S. spot bitcoin exchange-traded funds attracted $12.6 million on Friday, snapping a six-session outflow streak that saw investors pull around $1.15 billion.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "美国现货以太坊ETF周五净流入4300万美元（周四为4920万美元），结束了连续11周的净流出",
+    "quote": "Spot ether ETFs, meanwhile, attracted another $43 million after taking in $49.2 million on Thursday. That brought their weekly flows to a net positive after an 11-week outflow streak, according to SoSoValue data.",
+    "source": "coindesk_btc_47k_shorts.txt"
+  },
+  {
+    "claim": "12月19日周六下午约1点13分，韩国交易所Coinone暂停实时聊天室服务",
+    "quote": "According to the digital asset industry, Coinone shut down its live chat service at around 1:13 p.m. Saturday.",
+    "source": "herald_coinone_livechat.txt"
+  },
+  {
+    "claim": "Coinone聊天室冒充官方事件报道发布日期为2026年12月19日",
+    "quote": "Published : Dec. 19, 2026 - 15:54:28",
+    "source": "herald_coinone_livechat.txt"
+  }
+]

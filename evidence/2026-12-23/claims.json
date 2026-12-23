@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约8.0%（由Binance 8.049%四舍五入）",
+    "quote": "\"priceChangePercent\":\"8.049\"",
+    "source": "binance_btcusdt_24hr.txt"
+  },
+  {
+    "claim": "比特币目前约48598美元（由Binance 48598.45四舍五入）",
+    "quote": "\"lastPrice\":\"48598.45000000\"",
+    "source": "binance_btcusdt_24hr.txt"
+  },
+  {
+    "claim": "比特币24小时最高约48838美元（由Binance 48838.17四舍五入）",
+    "quote": "\"highPrice\":\"48838.17000000\"",
+    "source": "binance_btcusdt_24hr.txt"
+  },
+  {
+    "claim": "比特币24小时最低约44640美元（由Binance 44640.09四舍五入）",
+    "quote": "\"lowPrice\":\"44640.09000000\"",
+    "source": "binance_btcusdt_24hr.txt"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约5.8%（由Binance 5.837%四舍五入）",
+    "quote": "\"priceChangePercent\":\"5.837\"",
+    "source": "binance_ethusdt_24hr.txt"
+  },
+  {
+    "claim": "以太坊目前约1565美元（由Binance 1565.07四舍五入）",
+    "quote": "\"lastPrice\":\"1565.07000000\"",
+    "source": "binance_ethusdt_24hr.txt"
+  },
+  {
+    "claim": "以太坊24小时最高约1570美元",
+    "quote": "\"highPrice\":\"1570.00000000\"",
+    "source": "binance_ethusdt_24hr.txt"
+  },
+  {
+    "claim": "以太坊24小时最低约1446美元（由Binance 1446.31四舍五入）",
+    "quote": "\"lowPrice\":\"1446.31000000\"",
+    "source": "binance_ethusdt_24hr.txt"
+  },
+  {
+    "claim": "恐贪指数最新一期是12，处于极度恐惧",
+    "quote": "\"value\": \"12\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.txt"
+  },
+  {
+    "claim": "恐贪指数前一期是14，处于极度恐惧",
+    "quote": "\"value\": \"14\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.txt"
+  },
+  {
+    "claim": "Anthropic公开了超过200篇密码学与数学研究笔记",
+    "quote": "The two notes made up a small part of the more than 200 entries covering cryptography and mathematics.",
+    "source": "theblock_anthropic_quantum.txt"
+  },
+  {
+    "claim": "Zcash大涨25%，从约600美元涨到750美元",
+    "quote": "Zcash's native ZEC token jumped by 25% on Tuesday after Anthropic published a massive repository of cryptography research notes containing entries for Zcash and Bitcoin.\n\nZEC spiked from around $600 to as high as $750 shortly after the research surfaced.",
+    "source": "theblock_anthropic_quantum.txt"
+  },
+  {
+    "claim": "比特币在纽约午后交易中一度涨约5.7%至47400美元附近",
+    "quote": "The largest cryptocurrency jumped as much as 5.7% to around $47,400 in afternoon trading in New York.",
+    "source": "bloomberg_livemint_anthropic_quantum.txt"
+  },
+  {
+    "claim": "今年12月比特币曾跌破41000美元，为近三年来首次",
+    "quote": "Bitcoin subsequently tumbled below $41,000 for the first time in nearly three years.",
+    "source": "bloomberg_livemint_anthropic_quantum.txt"
+  },
+  {
+    "claim": "美国现货以太坊ETF周一净流入2660万美元，连续三个交易日净流入合计1.189亿美元",
+    "quote": "Investors poured $26.6 million into Ether (ETH) ETFs on Monday, bringing total net inflows over the past three trading days to $118.9 million, according to SoSoValue data.",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "以太坊ETF上周净流入4780万美元，结束了连续11周、累计流出约34亿美元的流出",
+    "quote": "as the funds attracted $47.8 million last week to end an 11-week outflow streak that saw investors withdraw roughly $3.4 billion.",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "Bitmine达成持有以太坊总供应量5%的目标，上周买入6548枚以太坊，并将约85%的持仓质押",
+    "quote": "Ether treasury company Bitmine Immersion Technologies said Monday that it reached its goal of acquiring 5% of the total Ether supply. The company bought 6,548 ETH over the past week, extending its buying streak to 76 consecutive weeks. Bitmine has also staked about 85% of its holdings",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "美国现货比特币ETF周一净流出2.167亿美元，过去8个交易日有7天流出",
+    "quote": "US spot Bitcoin ETFs recorded $216.7 million in outflows on Monday after briefly returning to inflows on Friday. The funds have seen withdrawals in seven of the past eight trading days",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "比特币ETF 12月累计净流出19亿美元，今年以来累计净流出约78亿美元",
+    "quote": "The latest withdrawals brought Bitcoin ETF net outflows to $1.9 billion so far in December and approximately $7.8 billion for the year.",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "以太坊ETF 12月累计仍净流出1.812亿美元",
+    "quote": "spot Ether ETFs have recorded $181.2 million in net withdrawals so far in December",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  },
+  {
+    "claim": "以太坊ETF今年以来累计净流出约17亿美元",
+    "quote": "Year-to-date net withdrawals total approximately $1.7 billion",
+    "source": "cointelegraph_eth_btc_etf.txt"
+  }
+]

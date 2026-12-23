@@ -1,0 +1,102 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约3.0%（原始值-3.007%）",
+    "quote": "\"priceChangePercent\": \"-3.007\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币目前约45016美元（原始值45016.49）",
+    "quote": "\"lastPrice\": \"45016.49000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约46473美元（原始值46472.66）",
+    "quote": "\"highPrice\": \"46472.66000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约44468美元（原始值44468.00）",
+    "quote": "\"lowPrice\": \"44468.00000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约3.8%（原始值-3.828%）",
+    "quote": "\"priceChangePercent\": \"-3.828\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊目前约1480美元（原始值1480.09）",
+    "quote": "\"lastPrice\": \"1480.09000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1543美元（原始值1542.82）",
+    "quote": "\"highPrice\": \"1542.82000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1458美元（原始值1458.39）",
+    "quote": "\"lowPrice\": \"1458.39000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "行情抓取时间为东京时间12月22日早上7点09分",
+    "quote": "\"fetched_at_tokyo\": \"2026/12/22 07:09:01\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是14（极度恐惧）",
+    "quote": "\"value\": \"14\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是13（极度恐惧）",
+    "quote": "\"value\": \"13\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "The Block于12月21日报道香港证监会向持牌加密券商发通函",
+    "quote": "Regulation• December 21, 2026, 11:30AM EST",
+    "source": "theblock_hk_sfc_withdrawals.txt"
+  },
+  {
+    "claim": "香港证监会建议对新增或修改的提币地址考虑设置24小时缓冲期",
+    "quote": "Firms should also consider implementing a 24-hour buffer for newly added or modified withdrawal addresses",
+    "source": "theblock_hk_sfc_withdrawals.txt"
+  },
+  {
+    "claim": "美国现货比特币ETF上周净流出9.02亿美元（SoSoValue数据）",
+    "quote": "U.S.-listed spot bitcoin exchange-traded funds (ETFs) recorded net outflows of $902 million last week, according to SoSoValue data.",
+    "source": "coindesk_btc_annual_loss_etf.txt"
+  },
+  {
+    "claim": "上周净流出超过并抹平了前一周5.02亿美元的净流入",
+    "quote": "That more than erased the $502 million of inflows the previous week",
+    "source": "coindesk_btc_annual_loss_etf.txt"
+  },
+  {
+    "claim": "比特币正走向17年历史上首次连续两年年度下跌",
+    "quote": "Bitcoin BTC$46,105.12 is on track to do something that it has never done before in its 17-year history: decline for a second straight year.",
+    "source": "coindesk_btc_annual_loss_etf.txt"
+  },
+  {
+    "claim": "比特币较去年12月已跌近50%，去年全年跌幅为6%",
+    "quote": "The largest cryptocurrency recently traded near $45,400, down nearly 50% since last December, according to CoinDesk data. This follows last year’s 6% drop.",
+    "source": "coindesk_btc_annual_loss_etf.txt"
+  },
+  {
+    "claim": "2024年之前比特币仅在2014、2018和2022年收跌，且每次下跌后次年都上涨",
+    "quote": "Through 2024, its only down years were 2014, 2018 and 2022, and each was followed by a gain.",
+    "source": "coindesk_btc_annual_loss_etf.txt"
+  },
+  {
+    "claim": "美国现货以太坊ETF终结了连续11周的净流出，上周录得4780万美元净流入",
+    "quote": "Meanwhile, US spot Ether ETFs ended an 11-week outflow streak, posting $47.8 million in net inflows.",
+    "source": "cointelegraph_btc_etf_outflows.txt"
+  },
+  {
+    "claim": "周五圣诞节当天Deribit约有95亿美元的比特币期权到期",
+    "quote": "About $9.5 billion in Bitcoin options are due to expire on Deribit on Friday",
+    "source": "cointelegraph_btc_etf_outflows.txt"
+  }
+]

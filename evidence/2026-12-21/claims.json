@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约1.4%（由原始-1.355%四舍五入得出）",
+    "quote": "\"priceChangePercent\": \"-1.355\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币现价约46440美元（由原始46439.72四舍五入得出）",
+    "quote": "\"lastPrice\": \"46439.72000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约47442美元（由原始47442.16四舍五入得出）",
+    "quote": "\"highPrice\": \"47442.16000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低45900美元",
+    "quote": "\"lowPrice\": \"45900.00000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约1.1%（由原始-1.066%四舍五入得出）",
+    "quote": "\"priceChangePercent\": \"-1.066\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊现价约1540美元（由原始1540.05四舍五入得出）",
+    "quote": "\"lastPrice\": \"1540.05000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1585美元（由原始1584.89四舍五入得出）",
+    "quote": "\"highPrice\": \"1584.89000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1515美元（由原始1515.13四舍五入得出）",
+    "quote": "\"lowPrice\": \"1515.13000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是13，处于极度恐惧",
+    "quote": "\"value\": \"13\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是12",
+    "quote": "\"value\": \"12\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "The Block 12月20日报道美国参议院批准SEC与CFTC新委员",
+    "quote": "Regulation• December 20, 2026, 9:53AM EST",
+    "source": "theblock_sec_cftc_commissioners.txt"
+  },
+  {
+    "claim": "Decrypt 12月20日报道Chainalysis 2027加密犯罪报告",
+    "quote": "Dec 20, 2026 2 min read",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "被盗稳定币停留在朝鲜黑客关联钱包里的平均时间压缩到约29分钟",
+    "quote": "collapsed from more than a day to about 29 minutes.",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "今年10月Binance失窃案金额达64亿美元，攻击者约每25秒新建一个钱包",
+    "quote": "During the record $6.4 billion Binance heist in October, the attackers spun up a new wallet roughly every 25 seconds",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "跨链桥洗钱中Thorchain一家占了约80%",
+    "quote": "with Thorchain alone accounting for about 80% of that cross-chain activity",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "Binance失窃案中Tether在3分钟内冻结了3000万美元的USDT",
+    "quote": "Chainalysis said Tether locked $30 million in USDT within three minutes during the Binance case.",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "Tether和Circle事发后数小时合计冻结约18亿美元，11月底前各方累计控制超过27亿美元",
+    "quote": "Tether and Circle together froze roughly $1.8 billion in the hours after the attack, and by late November, authorities and firms had secured more than $2.7 billion",
+    "source": "decrypt_north_korea_laundering.txt"
+  },
+  {
+    "claim": "2025年Bybit被盗案追回率约3%",
+    "quote": "That's a world away from the roughly 3% recovered after 2025's Bybit hack.",
+    "source": "decrypt_north_korea_laundering.txt"
+  }
+]

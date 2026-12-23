@@ -1,0 +1,68 @@
+# Ether ETFs Attract $119M as Bitcoin ETF Outflows Resume
+URL: https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows
+Published: 2026-12-22
+Author: Helen Partz
+
+Ether ETFs Attract $119M as Bitcoin ETF Outflows Resume
+
+Written by 
+
+Helen Partz
+
+, staff writer
+
+Edited by 
+
+Yohan Yun
+
+, staff editor
+
+Edited by 
+
+# Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume
+
+Markets Published Dec 22, 2026
+
+Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.
+
+## Summary Hide Show 
+
+- US spot Ether ETFs recorded three consecutive days of net inflows, attracting $118.9 million.
+- Monday's inflows followed Ether ETFs’ first positive week since late September.
+- Bitcoin ETFs recorded $216.7 million in net outflows on Monday, bringing December withdrawals to $1.9 billion and year-to-date outflows to approximately $7.8 billion.
+
+AI-generated, editor-reviewed
+
+Update (Dec. 22, 10:15 a.m. UTC): This article has been updated to include commentary from Birdeye head of research Trang Ha Nguyen.
+
+US spot Ether exchange-traded funds recorded three consecutive days of net inflows as investor demand showed signs of recovery following nearly three months of sustained weekly withdrawals.
+
+Investors poured $26.6 million into Ether (ETH) ETFs on Monday, bringing total net inflows over the past three trading days to $118.9 million, according to SoSoValue data.
+
+The inflows followed Ether ETFs’ first positive week since late September, as the funds attracted $47.8 million last week to end an 11-week outflow streak that saw investors withdraw roughly $3.4 billion.
+
+Ether ETF weekly flows since November. Source: SoSoValue
+
+The renewed ETF demand came amid a 7% rise in Ether’s price over the past seven days, compared with Bitcoin’s (BTC) gain of 2.8%, according to CoinGecko data. Ether also reclaimed its position as the second-largest cryptocurrency by market capitalization last week after Tether’s USDt (USDT) stablecoin briefly overtook it.
+
+Meanwhile, Ether treasury company Bitmine Immersion Technologies said Monday that it reached its goal of acquiring 5% of the total Ether supply. The company bought 6,548 ETH over the past week, extending its buying streak to 76 consecutive weeks. Bitmine has also staked about 85% of its holdings, temporarily reducing the amount of Ether available for trading.
+
+### Ether ETFs remain in negative territory for 2026
+
+Despite the recent inflows, spot Ether ETFs have recorded $181.2 million in net withdrawals so far in December, putting the funds on course for their third consecutive month of outflows.
+
+Trang Ha Nguyen, head of research at crypto analytics platform Birdeye, cautioned that the recent inflows were not enough to signal a sustained recovery.
+
+“Three days of inflows is a better sign than one, but it’s not enough to change my view that this is a relief rally,” Nguyen told Cointelegraph.
+
+Year-to-date net withdrawals total approximately $1.7 billion, while total net assets across the funds stood at $7.38 billion on Monday, down 58% from $17.6 billion at the end of September.
+
+Meanwhile, US spot Bitcoin ETFs recorded $216.7 million in outflows on Monday after briefly returning to inflows on Friday. The funds have seen withdrawals in seven of the past eight trading days, including $902.3 million in net outflows last week.
+
+The latest withdrawals brought Bitcoin ETF net outflows to $1.9 billion so far in December and approximately $7.8 billion for the year.
+
+Nguyen said the divergence in ETF flows appeared to reflect a shift in investor preferences within crypto rather than fresh capital entering the market.
+
+“If inflows hold for the rest of the month and December turns positive, I’d start to see this as more than a relief rally,” she added.
+
+© Cointelegraph 2013 - 2026

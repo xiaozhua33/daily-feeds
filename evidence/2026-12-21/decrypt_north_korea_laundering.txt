@@ -1,0 +1,45 @@
+URL: https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months
+
+Page image: https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg
+
+North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Decrypt
+
+# North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months
+
+## Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.
+
+By Decrypt Staff
+
+Edited by Guillermo Jimenez
+
+Dec 20, 2026 2 min read
+
+In this article
+
+North Korea and hacking. Image: Shutterstock/Decrypt
+
+#### In brief
+
+- Chainalysis says North Korea's laundering has accelerated sharply, with stolen stablecoins now moved from a linked wallet in about 29 minutes, down from more than a day.
+- The hackers increasingly rely on cross-chain bridges—Thorchain handled roughly 80% of that activity—plus mixers, homemade meme coins and automation.
+- Defenders freeze faster too, locking up more than $2.7 billion of the Binance haul, but cashing out stolen funds still takes months.
+
+Stealing the crypto was never the hard part. For North Korea, the challenge is turning billions in traceable tokens into money it can actually spend—and this year that laundering race sped up on both sides.
+
+In its 2027 Crypto Crime Report, Chainalysis laid out how fast Pyongyang's launderers now move. The average time stolen stablecoins sat in a North Korea-linked wallet before being shuffled onward collapsed from more than a day to about 29 minutes.
+
+During the record $6.4 billion Binance heist in October, the attackers spun up a new wallet roughly every 25 seconds, spreading funds across thousands of addresses and nearly a dozen blockchains within days.
+
+The tooling has shifted, too. Cross-chain bridges now handle a growing share of the laundering—with Thorchain alone accounting for about 80% of that cross-chain activity—as hackers swap stolen Ethereum into Bitcoin before funneling it into mixers.
+
+As Decrypt reported, the launderers have also gotten creative, minting their own worthless meme coins and routing funds through decentralized-exchange pools to break the trail.
+
+Chainalysis said the post-hack cash-out now involves thousands of rapid transactions, and its own investigators leaned on an AI tool to trace funds across tens of thousands of addresses—a machine-speed chase on both ends.
+
+Stablecoin issuers can freeze tainted tokens almost as fast as they move: Chainalysis said Tether locked $30 million in USDT within three minutes during the Binance case. As Decrypt reported, Tether and Circle together froze roughly $1.8 billion in the hours after the attack, and by late November, authorities and firms had secured more than $2.7 billion—with U.S. prosecutors winning approval to seize over $1.2 billion.
+
+That's a world away from the roughly 3% recovered after 2025's Bybit hack. But freezing isn't recovering, and a locked wallet doesn't undo a theft. The hackers still control most of the Binance haul, and analysts expect them to grind it out through over-the-counter brokers over months.
+
+As Chainalysis analyst Tom McLouth put it to Reuters: "Stealing $6 billion in cryptocurrency is not the same as having $6 billion to spend."
+
+© 2026 Decrypt Media, Inc. All rights reserved

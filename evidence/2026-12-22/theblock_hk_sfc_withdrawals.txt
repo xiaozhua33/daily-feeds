@@ -1,0 +1,36 @@
+Page image: https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/hong-kong-unsplash-crop-scaled.jpg
+
+Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks | The Block
+
+# Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks
+
+The SFC is calling for automated withdrawal freezes and transaction limits for third-party crypto service providers.
+
+By Kyle Baird • Edited by Jason Shubnell (jshubnell@theblock.co)
+
+Regulation• December 21, 2026, 11:30AM EST
+
+#### Quick Take
+
+- Hong Kong’s SFC outlined multiple cybersecurity incidents involving unauthorized crypto withdrawals from licensed brokers.
+- The regulator told brokers to strengthen their security controls or stop offering crypto withdrawal services.
+
+Hong Kong's Securities and Futures Commission is putting licensed crypto brokers on notice, telling them they need to tighten up their security controls or stop offering withdrawals.
+
+The warning follows several hacks over the past year that resulted in clients losing money.
+
+The SFC sent out a circular on Monday detailing cybersecurity incidents involving unauthorized withdrawals from brokers' client accounts on licensed crypto exchanges.
+
+In one of the attached case studies, an attacker was able to go undetected for roughly an entire month. They gained access to multiple systems and stole credentials before the withdrawals were noticed. The attacker also covered their tracks by deleting event logs along the way, so investigators were not able to get the full scope of the breach.
+
+Other incidents involved third-party providers. In one of those, an attacker obtained permissions that allowed them to withdraw funds, but they couldn't add new withdrawal addresses. They were able to send funds to customer wallets but not to one that they controlled. The recipients subsequently sent the crypto back to the broker.
+
+The SFC did not identify the firms involved or say how much was stolen.
+
+The SFC shared some safeguards for crypto firms, including limits on size and frequency of withdrawals, real-time monitoring, and automatic withdrawal suspensions when a threat is found.
+
+Firms should also consider implementing a 24-hour buffer for newly added or modified withdrawal addresses to slow down an attacker and give brokers a window to investigate.
+
+© 2026 The Block. All Rights Reserved. This content is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.
+
+© 2026 the block. all rights reserved.

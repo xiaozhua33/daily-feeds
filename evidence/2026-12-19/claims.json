@@ -1,0 +1,92 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约0.3%（由0.258%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"0.258\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币当前价格约45978美元（由45977.87四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"45977.87000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约46222美元",
+    "quote": "\"highPrice\":\"46222.00000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约43818美元（由43817.80四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"43817.80000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约2.7%（由2.718%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"2.718\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊当前价格约1529美元（由1528.55四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"1528.55000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1540美元（由1539.77四舍五入计算得出）",
+    "quote": "\"highPrice\":\"1539.77000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1415美元（由1415.08四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"1415.08000000\"",
+    "source": "binance_ticker_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期为10，极度恐惧",
+    "quote": "\"value\": \"10\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期为8，极度恐惧",
+    "quote": "\"value\": \"8\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "日本央行12月18日将政策利率上调25个基点至1.5%，创1995年以来31年新高",
+    "quote": "In a widely expected move, the BOJ raised its policy rate by 25 basis points to 1.5%, taking rates to levels unseen since 1995.",
+    "source": "reuters_boj_rate_hike.txt"
+  },
+  {
+    "claim": "日本央行加息决定以7票赞成、2票反对通过",
+    "quote": "The decision was made by a 7-2 vote",
+    "source": "reuters_boj_rate_hike.txt"
+  },
+  {
+    "claim": "日本11月年度核心消费者通胀率达到2.6%",
+    "quote": "Japan's annual core consumer inflation hit 2.6% in November",
+    "source": "reuters_boj_rate_hike.txt"
+  },
+  {
+    "claim": "比特币周五一度跌破44000美元，随后反弹回到45000美元上方",
+    "quote": "Bitcoin recovered above $45,000 on Friday after briefly falling below $44,000",
+    "source": "cointelegraph_btc_boj.txt"
+  },
+  {
+    "claim": "美国现货比特币ETF周四净流出8940万美元，过去6个交易日累计净流出11.5亿美元",
+    "quote": "Investors withdrew $89.4 million from US spot Bitcoin ETFs on Thursday, bringing total net outflows over the past six trading days to $1.15 billion",
+    "source": "cointelegraph_btc_boj.txt"
+  },
+  {
+    "claim": "美国现货以太坊ETF周四净流入4920万美元",
+    "quote": "investors put $49.2 million into US spot Ether ETFs on Thursday",
+    "source": "cointelegraph_btc_boj.txt"
+  },
+  {
+    "claim": "Coinbase于12月18日宣布终止与Au10tix合作",
+    "quote": "Dec 18, 2026",
+    "source": "decrypt_coinbase_au10tix.txt"
+  },
+  {
+    "claim": "Au10tix于12月5日披露，其早在11月25日发现系统存在未经授权的访问",
+    "quote": "In a December 5 disclosure, Au10tix said it had discovered unauthorized access to identity verification data on November 25.",
+    "source": "decrypt_coinbase_au10tix.txt"
+  }
+]
