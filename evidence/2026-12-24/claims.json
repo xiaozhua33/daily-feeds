@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约2.6%（由Binance 24小时涨跌幅-2.568%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"-2.568\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币目前约47119美元（由47118.88000000四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"47118.88000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约49588美元",
+    "quote": "\"highPrice\":\"49588.00000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约46133美元（由46132.61000000四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"46132.61000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约2.0%（由Binance 24小时涨跌幅-2.015%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"-2.015\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊目前约1530美元（由1530.35000000四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"1530.35000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1585美元（由1584.57000000四舍五入计算得出）",
+    "quote": "\"highPrice\":\"1584.57000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1483美元（由1483.44000000四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"1483.44000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是10（极度恐惧）",
+    "quote": "\"value\": \"10\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是12（极度恐惧）",
+    "quote": "\"value\": \"12\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "美国11月PCE物价指数环比涨0.1%，低于10月的0.3%",
+    "quote": "The Personal Consumption Expenditure Price Index rose 0.1% in November, in line with market forecasts and down from 0.3% in October.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "美国11月PCE同比涨3.8%，高于预期的3.7%，与10月持平",
+    "quote": "On a year-over-year basis, PCE prices rose 3.8%, faster than the 3.7% forecast and matching the October rate.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "美国11月核心PCE环比涨0.2%，低于10月的0.3%",
+    "quote": "Core PCE prices rose 0.2% in November, in line with expectations, and down from 0.3% in October.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "美国11月核心PCE同比涨3.4%，高于10月的3.3%",
+    "quote": "Core PCE prices year-over-year were up 3.4%, in line with expectations and up from 3.3% in October.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "市场预期美联储明年1月底会议继续加息的概率升至85%，一个月前是63%",
+    "quote": "The odds of a rate hike at the Fed’s next meeting in late January have risen to a new high of 85%. One month ago, they were at 63%.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "数据公布后比特币短线一度跌约1%至46800美元",
+    "quote": "Bitcoin is sliding on the news, dipping about 1% to $46,800.",
+    "source": "coindesk_pce_inflation_2026-12-23.txt"
+  },
+  {
+    "claim": "12月25日圣诞节Deribit将有约106亿美元的比特币和以太坊期权到期，占两类资产期权持仓量的44%",
+    "quote": "About $10.6 billion in bitcoin and ether options expire on Deribit on Christmas Day, accounting for 44% of outstanding options contracts for the two assets on the exchange.",
+    "source": "coindesk_deribit_expiry_2026-12-23.txt"
+  },
+  {
+    "claim": "其中比特币期权超过195000份、价值92.6亿美元，以太坊期权868629份、价值12.6亿美元",
+    "quote": "In total, over 195,000 BTC contracts worth $9.26 billion, and 868,629 ETH contracts worth $1.26 billion are due to expire on Christmas Day, Deribit data show.",
+    "source": "coindesk_deribit_expiry_2026-12-23.txt"
+  },
+  {
+    "claim": "比特币看跌期权主要集中在45000、40000和35000美元",
+    "quote": "Bitcoin positioning is stacked in bearish puts at strikes of $45,000, $40,000 and $35,000.",
+    "source": "coindesk_deribit_expiry_2026-12-23.txt"
+  },
+  {
+    "claim": "今年早些时候在60000到120000美元押注上涨的看涨期权大概率到期作废",
+    "quote": "many bullish bets placed earlier in the year at prices ranging from $60,000 to $120,000 are likely to expire worthless.",
+    "source": "coindesk_deribit_expiry_2026-12-23.txt"
+  },
+  {
+    "claim": "本次到期比特币最大痛点在60000美元，以太坊最大痛点在1770美元",
+    "quote": "For Friday's settlement, bitcoin's max pain sits at $60,000 and ether’s at $1,770, notably higher than their going market prices of $47,100 and $1,510, respectively.",
+    "source": "coindesk_deribit_expiry_2026-12-23.txt"
+  }
+]

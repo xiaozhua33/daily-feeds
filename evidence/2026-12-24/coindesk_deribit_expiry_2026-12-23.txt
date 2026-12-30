@@ -1,0 +1,60 @@
+# Bitcoin traders cling to their hedges down to $35,000 as $10.6 billion expiry nears
+URL: https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears
+Published: 2026-12-23
+Author: Omkar Godbole
+
+Bitcoin traders cling to their hedges down to $35,000 as $10.6 billion expiry nears
+
+# Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
+
+## Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide.
+
+By Omkar Godbole| Edited by Sheldon Reback Dec 23, 2026, 6:05 a.m. EST
+
+Enlarge image
+
+Close
+
+Traders cling to BTC hedges ahead of Friday's expiry. (Jimmy Chan/Pexels)
+
+Summary
+
+- About $10.6 billion in bitcoin and ether options expire on Deribit on Christmas Day, accounting for 44% of outstanding options contracts for the two assets on the exchange.
+- Bitcoin positioning is stacked in bearish puts at strikes of $45,000, $40,000 and $35,000. 
+- With bitcoin trading near $47,100, many bullish bets placed earlier in the year at prices ranging from $60,000 to $120,000 are likely to expire worthless.
+
+Bitcoin BTC$45,339.38 traders have yet to unbuckle their seatbelts, CoinDesk noted recently, and that holds true even as Friday's $10.6 billion options expiry nears.
+
+The positioning looks decisively defensive, concentrated in put options at the $45,000, $40,000, and $35,000 strike prices on Deribit.
+
+Puts give the buyer the right, but not the obligation, to sell the underlying asset at a set price by a specific date. In effect, they act as insurance against price declines. A put option at $35,000 is essentially a hedge for someone who wants to protect their long position in spot or futures market or to profit from a potential spot price slide below $35,000. 
+
+"Heavy protective stacks anchor the downside at $45-40-35K," Jean-David Péquignot, the chief commercial officer at the derivatives exchange, said in a market note about the Dec. 25 quarterly settlement. 
+
+In total, over 195,000 BTC contracts worth $9.26 billion, and 868,629 ETH contracts worth $1.26 billion are due to expire on Christmas Day, Deribit data show. Together, they account for 44% of total open interest across both assets on the exchange, with bitcoin making up nearly 88% of the expiring notional value.
+
+Deribit is the world’s leading crypto options platform. One contract represents one BTC or ETH. 
+
+Enlarge image
+
+Close
+
+BTC options: Distribution of open interest in Dec. 25 expiry. (Deribit)
+
+In bitcoin’s case, open call options, or bullish plays, still outnumber puts by 123,109 contracts to 72,748. 
+
+Call open interest clusters heavily at the $80,000, $60,000, $100,000, $90,000, and $120,000 strike prices, while prominent put activity stands out at $40,000, $35,000, $50,000, and $20,000.
+
+Those higher-strike calls likely reflect bullish bets such as call spreads placed earlier in the year. At one point in September, bitcoin traded above its 200-week simple moving average, indicating potential for a run higher. Spot prices have since retreated to under $50,000.
+
+"Large legacy bullish structures built during Q2–Q3 sit far out-of-the-money from $60K all the way to $120K, and are almost entirely slated to expire worthless," Péquignot said.
+
+Another data point worth noting is the " max pain," the price level at which option buyers stand to lose the most money at expiration.
+
+For Friday's settlement, bitcoin's max pain sits at $60,000 and ether’s at $1,770, notably higher than their going market prices of $47,100 and $1,510, respectively. 
+
+Deribit noted that the gap "serves as a stark accounting of Q4’s drawdown.”
+
+Legacy year-end call buyers are heavily offside, while put holders across the $45-60K BTC strikes and $1,500-1,800 ETH strikes carry substantial intrinsic value into expiration,” Péquignot noted. 
+
+© 2026 CoinDesk, Inc.

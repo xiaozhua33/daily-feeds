@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约1.1%（1.144%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"1.144\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币现在约49831美元（49830.85四舍五入）",
+    "quote": "\"lastPrice\":\"49830.85000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约50419美元",
+    "quote": "\"highPrice\":\"50419.29000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约48967美元（48966.67四舍五入）",
+    "quote": "\"lowPrice\":\"48966.67000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约1.1%（1.061%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"1.061\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊现在约1592美元",
+    "quote": "\"lastPrice\":\"1592.31000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1618美元（1617.99四舍五入）",
+    "quote": "\"highPrice\":\"1617.99000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1567美元（1566.92四舍五入）",
+    "quote": "\"lowPrice\":\"1566.92000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是16",
+    "quote": "\"value\": \"16\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是15",
+    "quote": "\"value\": \"15\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "周日早上比特币24小时成交额约128亿美元",
+    "quote": "$12.8 billion Sunday",
+    "source": "asymmetry_crypto_overnight_2026-12-27.txt"
+  },
+  {
+    "claim": "周五同一时段成交额约389亿美元",
+    "quote": "$38.9 billion Friday",
+    "source": "asymmetry_crypto_overnight_2026-12-27.txt"
+  },
+  {
+    "claim": "挖矿难度下调约5.94%（-5.9447%四舍五入）",
+    "quote": "\"previousRetarget\":-5.9446802082045735",
+    "source": "mempool_difficulty_adjustment.json"
+  },
+  {
+    "claim": "难度降到约126.67万亿（区块981792，126670117964737.3）",
+    "quote": "[1798348127,981792,126670117964737.3,0.940553]",
+    "source": "mempool_difficulty_adjustments_2y.json"
+  },
+  {
+    "claim": "今年年初难度约148.26万亿（148258433855481.3）",
+    "quote": "[1766634486,929376,148258433855481.3,1.00043]",
+    "source": "mempool_difficulty_adjustments_2y.json"
+  },
+  {
+    "claim": "全年降了约14.56%（126670117964737.3÷148258433855481.3−1，计算得出）",
+    "quote": "126670117964737.3",
+    "source": "mempool_difficulty_adjustments_2y.json"
+  },
+  {
+    "claim": "据The Crypto Basic报道，这是今年第14次下调",
+    "quote": "the 14th downward adjustment of 2026",
+    "source": "thecryptobasic_daily_2026-12-27.txt"
+  },
+  {
+    "claim": "攻击者把约604,095 USDC转进Bybit六个充值地址",
+    "quote": "approximately 604,095 USDC into six Bybit deposit addresses",
+    "source": "cryptonews_bybit_freeze_2026-12-27.txt"
+  },
+  {
+    "claim": "这不到被盗总额的1%",
+    "quote": "less than 1% of the estimated haul",
+    "source": "cryptonews_bybit_freeze_2026-12-27.txt"
+  },
+  {
+    "claim": "攻击者把大部分赃款换成了约38,000个以太坊和约1870万DAI",
+    "quote": "about 38,000 ETH and 18.7 million DAI",
+    "source": "cryptonews_bybit_freeze_2026-12-27.txt"
+  },
+  {
+    "claim": "美联储12月会议纪要周三12月30日美东下午2点公布（东京时间12月31日凌晨4点，换算得出）",
+    "quote": "Wednesday, December 30, at 2 p.m. ET",
+    "source": "asymmetry_crypto_overnight_2026-12-27.txt"
+  }
+]

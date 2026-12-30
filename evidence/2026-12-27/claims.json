@@ -1,0 +1,97 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约1.6%（-1.585%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-1.585\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币现在约49262美元（49261.64四舍五入）",
+    "quote": "\"lastPrice\":\"49261.64000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约50214美元（50214.14四舍五入）",
+    "quote": "\"highPrice\":\"50214.14000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约48688美元",
+    "quote": "\"lowPrice\":\"48688.00000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约1.5%（-1.460%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-1.460\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊现在约1576美元（1575.81四舍五入）",
+    "quote": "\"lastPrice\":\"1575.81000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1605美元（1604.90四舍五入）",
+    "quote": "\"highPrice\":\"1604.90000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1552美元（1552.07四舍五入）",
+    "quote": "\"lowPrice\":\"1552.07000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是15，和前一期一样（两期都是15）",
+    "quote": "\"value\": \"15\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "圣诞节到期的比特币期权规模约96亿美元",
+    "quote": "worth roughly $9.6 billion",
+    "source": "trade2spike_btc_christmas_expiry_2026-12-26.txt"
+  },
+  {
+    "claim": "比特币在Binance一度涨到50704.68美元",
+    "quote": "bitcoin traded at $50,704.68 on Binance",
+    "source": "trade2spike_btc_christmas_expiry_2026-12-26.txt"
+  },
+  {
+    "claim": "12月10日以来第一次站上5万美元",
+    "quote": "It was the first time the price had been above $50,000 since the early hours of December 10",
+    "source": "trade2spike_btc_christmas_expiry_2026-12-26.txt"
+  },
+  {
+    "claim": "比特币比今年年初低了约43%",
+    "quote": "Bitcoin is about 43% lower than at the start of 2026",
+    "source": "trade2spike_btc_christmas_expiry_2026-12-26.txt"
+  },
+  {
+    "claim": "12月30日周三美联储公布12月会议纪要",
+    "quote": "The minutes of the Fed's December meeting on Wednesday, December 30",
+    "source": "trade2spike_btc_christmas_expiry_2026-12-26.txt"
+  },
+  {
+    "claim": "43个钱包提走约8140万美元USDC和约500万美元cbBTC",
+    "quote": "43 wallets that withdrew about $81.4 million in USDC and $5 million worth of Coinbase's wrapped bitcoin token cbBTC",
+    "source": "theblock_coinbase_86m_2026-12-26.txt"
+  },
+  {
+    "claim": "损失估算约8600万美元，超过上季度6170万美元营业利润",
+    "quote": "the estimated $86 million loss is more than Coinbase's operating income of $61.7 million last quarter",
+    "source": "theblock_coinbase_86m_2026-12-26.txt"
+  },
+  {
+    "claim": "12月20日和23日分别提走约15万和40万美元",
+    "quote": "withdrew about $150,000 from Coinbase on Dec. 20 and $400,000 on Dec. 23",
+    "source": "theblock_coinbase_86m_2026-12-26.txt"
+  },
+  {
+    "claim": "每次新到账就提走余额的99%",
+    "quote": "repeatedly withdrew 99% of the balance in a Coinbase account",
+    "source": "theblock_coinbase_86m_2026-12-26.txt"
+  },
+  {
+    "claim": "安全公司人士称配合Bybit冻结约60万USDC（604,095四舍五入，计算得出）",
+    "quote": "freeze about 604,095 USDC",
+    "source": "theblock_coinbase_86m_2026-12-26.txt"
+  }
+]

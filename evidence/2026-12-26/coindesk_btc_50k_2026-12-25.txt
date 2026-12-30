@@ -1,0 +1,43 @@
+Page image: https://cdn.sanity.io/images/s3y3vcno/production/5593be60de4c01116ba4139c9e62bfb2fa16b3e1-1520x856.png?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75
+
+BTC price news: Bitcoin zooms above $50,000 in Christmas rally
+
+# Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases
+
+## Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.
+
+By Shaurya Malwa, Sheldon Reback
+
+Updated Dec 25, 2026, 6:21 a.m. EST Published Dec 25, 2026, 1:12 a.m. EST
+
+Enlarge image
+
+Close
+
+Bitcoin rose to a two-week high, climbing above $50,000. (CoinDesk)
+
+Summary
+
+- Bitcoin rose almost 5% over 24 hours to a two-week high in light trading with many traditional markets closed for Christmas.
+- Zcash led gains among major cryptocurrencies, jumping 15% and propelling its seven-day advance to 22%.
+- The rally began Tuesday after Anthropic published an AI-led review that judged the backup cryptography to a proposed Bitcoin post-quantum upgrade sound even though it identified some gaps in the plan.
+
+Bitcoin BTC$45,339.38 rose almost 5% in the past 24 hours to a two-week high above $50,600 after crude oil fell and U.S. technology shares gained on Thursday. Most traditional markets are closed Friday for the Christmas holiday.
+
+The CoinDesk 20 Index (CD20) added 2.5% since midnight UTC and is on track for a third straight weekly gain for the first time since Oct. 4.
+
+Zcash (ZEC) led 24-hour gains among the biggest cryptocurrencies, adding 15% to over $800. XRP (XRP) and solana (SOL) rose about 4%. Hyperliquid’s HYPE rose 3%, as did ether ETH$1,600.39 and BNB.
+
+Bitcoin’s rally extends a recovery that began Tuesday, when Anthropic ANT$157.08· Market Closed published research notes, credited to its AI model Claude, on a proposed upgrade to the blockchain’s software designed to protect it from future quantum computers. 
+
+The review found a couple flaws in the plan, but judged its backup cryptography sound, a finding that was enough to push bitcoin above $48,000 within hours. The notes also called Zcash "perhaps the most sophisticated cryptography ever deployed.” The privacy-focused coin has surged almost 22% in the past seven days.
+
+It's a sharp turn in mood. Earlier this month, warnings that AI could speed up attacks on encryption knocked bitcoin to its lowest level in nearly three years. Now an AI lab's detailed review of Bitcoin's defenses is helping lift it.
+
+Crude oil fell for a second day on Thursday as tensions cooled after President Donald Trump said he had no immediate plans to resume attacks on Iran. Cheaper oil eases inflation worries, which gives traders more room to buy riskier assets.
+
+A large batch of bitcoin options expires on Friday, with trading thin over the Christmas holiday.
+
+UPDATE (Dec. 25, 11:15 UTC): Updates prices, adds CoinDesk 20 Index trading in second paragraph; rewrites headline.
+
+© 2026 CoinDesk, Inc.

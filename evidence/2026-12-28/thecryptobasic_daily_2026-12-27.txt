@@ -1,0 +1,65 @@
+Page image: https://thecryptobasic.com/wp-content/uploads/2026/10/The-Crypto-Basic-Daily-Edition.png
+
+TCB Daily Edition: What Happened in Crypto on December 27, 2026
+
+# TCB Daily Edition: What Happened in Crypto on December 27, 2026
+
+ Albert Brown
+
+December 27, 2026
+
+ 
+
+The Crypto Basic Daily Edition brings together the key crypto news from the past 24 hours, covering major company announcements, partnerships, regulatory developments, and other important industry updates.
+
+The Crypto Basic Daily Edition brings together the most important crypto news from the past 24 hours, covering major company announcements, market developments, partnerships, and regulatory updates.
+
+Bitcoin reclaimed the $50,000 mark on Sunday, gaining 1.71% to trade at $50,147. Ethereum climbed 1.70% to $1,605, while XRP recorded a modest gain of 0.24% to reach $0.8059. Meanwhile, crypto market liquidations totaled $102.6 million over 24 hours, with short positions accounting for 58.7% of the total.
+
+Here are ten developments and disclosures from December 27.
+
+## Bitcoin Mining Difficulty on Track for First Annual Decline in History
+
+Bitcoin mining difficulty dropped 5.94% to 126.67 trillion on Sunday at block 981,792, marking its second consecutive reduction and the 14th downward adjustment of 2026. Mining difficulty has now fallen 14.56% from the 148.26 trillion recorded at the beginning of the year. With the next adjustment expected in January 2027, Bitcoin is on course to register its first annual mining difficulty decline since its inception.
+
+## Nearly 900 Million XRP Enter Binance in 12 Days as Analyst Identifies Potential Data Discrepancies
+
+CryptoQuant analyst Gaah revealed Sunday that Binance recorded approximately 898 million XRP in deposits and 883 million XRP in withdrawals between December 15 and 26. The analyst also identified an unusual jump in tracked daily deposits from just five on December 13 to over 11,000 on December 15, suggesting that previously unidentified exchange wallets may have been recognized again.
+
+## Metaplanet-Linked Wallets Receive $112 Million in Bitcoin
+
+Blockchain analytics platform Onchain Lens reported Sunday that wallets associated with Japanese Bitcoin treasury company Metaplanet received 2,272 BTC, valued at approximately $112.18 million. Of this amount, 1,972 BTC worth $97.34 million originated from QCP Capital. Metaplanet discontinued the public disclosure of individual Bitcoin wallet addresses on December 1 for security reasons. The transfers do not independently confirm new purchases.
+
+## OKX CEO Says AI Has Replaced 99% of Manual Programming at the Exchange
+
+OKX founder and CEO Star Xu disclosed Sunday that artificial intelligence has already replaced 99% of manual programming work at the cryptocurrency exchange. Xu expects the economic value of writing source code to approach zero over time and aims to make AI central to OKX’s operations by 2027. However, he warned that faster coding could introduce additional security vulnerabilities without adequate testing and oversight.
+
+## Ripple’s David Schwartz Reveals His XRP Ledger Server Handles 32,000 Messages Per Second
+
+Ripple CTO Emeritus David Schwartz disclosed Sunday that his independently operated XRP Ledger server now handles 32,000 peer messages per second while maintaining over 600 simultaneous connections. Data shared by Schwartz showed 617 connected peers, up from 501 in mid-September. The figures measure communication between network servers and are separate from the XRP Ledger’s transaction processing capacity.
+
+## Jupiter Community Approves 50% Reduction in JUP Staking Rewards
+
+Jupiter DAO approved a proposal Sunday to extend its Active Staking Rewards program through 2027 while reducing quarterly distributions from 50 million to 25 million JUP. Approximately 83% of the 450.7 million votes supported the proposal. The annual distribution of 100 million JUP will come entirely from existing treasury holdings, requiring no additional token issuance or unlocks.
+
+## Ethereum Open Interest on Binance Rebounds to $4.7 Billion Despite Weaker Buying Activity
+
+CryptoQuant analyst Amr Taha reported Sunday that Ethereum open interest on Binance reached $4.7 billion, recovering to levels last recorded on December 1 despite ETH trading approximately 7% lower. Since December 23, Ethereum’s price has increased roughly 6%, while open interest has climbed 10%. However, cumulative net taker volume has declined by $1.63 billion since the beginning of December.
+
+## Arthur Hayes Adds Another $516,000 in Venice Token as Altcoin Purchases Approach $10 Million
+
+BitMEX co-founder Arthur Hayes purchased another 15,600 Venice Tokens (VVV), worth approximately $516,000, on Sunday, according to Lookonchain. Since December 8, Hayes has accumulated approximately $4.52 million in HYPE, $1.6 million in ENA, $1.46 million in UNI, and $1.77 million in VVV. The four positions collectively showed an estimated unrealized profit of $1.38 million at the time of reporting.
+
+## Manta Network Restores Ethereum Layer 2 Blockchain Following Network Outage
+
+Manta Network confirmed Sunday that its Ethereum Layer 2 blockchain, Manta Pacific, had returned to full operation following Saturday’s disruption. The team restored block production and network access while confirming that user funds remained safe. The outage had prompted several cryptocurrency exchanges, including South Korea’s Bithumb and Coinone, to temporarily suspend MANTA deposits and withdrawals.
+
+## Injective Approves First Public Quantum-Resistant Testnet
+
+Injective’s community approved governance proposal IIP-729 on Sunday, paving the way for the launch of Frontier, its first public post-quantum testnet. Approximately 12.36 million INJ voted in favor of the proposal, compared with 81,496 INJ against it. The upcoming testnet will evaluate quantum-resistant security features for cryptocurrency transfers, trading orders, validator operations, and tokenized real-world assets.
+
+Albert Brown https://thecryptobasic.com/
+
+Albert Brown is a cryptocurrency investor and journalist who has been in the nascent space since 2017. His love and passion for technological innovations made him delve deeper into the world of blockchain and cryptocurrencies. As a journalist, Brown has written on several crypto-related topics that have been referenced by popular industry players like Tyler Winklevoss, Binance CZ, etc.
+
+© The Crypto Basic, 2020-2026, All Rights Reserved.

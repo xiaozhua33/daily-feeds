@@ -1,0 +1,82 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约2.9%（2.904%四舍五入）",
+    "quote": "\"priceChangePercent\":\"2.904\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币目前约50132美元（50132.09四舍五入）",
+    "quote": "\"lastPrice\":\"50132.09000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约50705美元（50704.68四舍五入）",
+    "quote": "\"highPrice\":\"50704.68000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约48703美元（48702.70四舍五入）",
+    "quote": "\"lowPrice\":\"48702.70000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约3.1%（3.092%四舍五入）",
+    "quote": "\"priceChangePercent\":\"3.092\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊目前约1601美元（1600.63四舍五入）",
+    "quote": "\"lastPrice\":\"1600.63000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1626美元（1625.73四舍五入）",
+    "quote": "\"highPrice\":\"1625.73000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1551美元（1551.39四舍五入）",
+    "quote": "\"lowPrice\":\"1551.39000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是15，处于极度恐惧区间",
+    "quote": "\"value\": \"15\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是13",
+    "quote": "\"value\": \"13\",\n\t\t\t\"value_classification\": \"Extreme Fear\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "CoinDesk 12月25日报道Coinbase因充值处理漏洞被盗超8000万美元公司自有资金",
+    "quote": "An attacker exploited a bug in Coinbase’s deposit processing to take an estimated $80 million in company funds.",
+    "source": "coindesk_coinbase_exploit_2026-12-25.txt"
+  },
+  {
+    "claim": "Lookonchain估算Coinbase本次损失约8600万美元",
+    "quote": "Blockchain analytics platform Lookonchain put the total at $86 million.",
+    "source": "coindesk_coinbase_exploit_2026-12-25.txt"
+  },
+  {
+    "claim": "后续追踪估算被盗约8560万美元，全部被换成42454枚以太坊和1868万枚DAI",
+    "quote": "A follow-up report put the theft at about $85.6 million, all of it now swapped into 42,454 ether and 18.68 million DAI.",
+    "source": "thehackernews_coinbase_exploit_2026-12-25.txt"
+  },
+  {
+    "claim": "Coinbase截至9月30日持有86亿美元自有现金及现金等价物，与44.6亿美元客户托管资金分开存放",
+    "quote": "Its most recent quarterly filing listed $8.6 billion in cash and cash equivalents as of September 30, held separately from $4.46 billion in customer custodial funds.",
+    "source": "thehackernews_coinbase_exploit_2026-12-25.txt"
+  },
+  {
+    "claim": "CoinDesk 12月25日报道比特币过去24小时一度涨超50600美元创两周新高",
+    "quote": "rose almost 5% in the past 24 hours to a two-week high above $50,600",
+    "source": "coindesk_btc_50k_2026-12-25.txt"
+  },
+  {
+    "claim": "CoinDesk 20指数自世界协调时午夜以来涨2.5%，有望实现10月4日以来首次连续三周上涨",
+    "quote": "The CoinDesk 20 Index (CD20) added 2.5% since midnight UTC and is on track for a third straight weekly gain for the first time since Oct. 4.",
+    "source": "coindesk_btc_50k_2026-12-25.txt"
+  }
+]

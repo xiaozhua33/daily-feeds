@@ -1,0 +1,87 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约2.0%（-2.036%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-2.036\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币现在约48688美元（48687.89四舍五入）",
+    "quote": "\"lastPrice\":\"48687.89000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约49933美元（49932.75四舍五入）",
+    "quote": "\"highPrice\":\"49932.75000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约47676美元（47676.34四舍五入）",
+    "quote": "\"lowPrice\":\"47676.34000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约1.9%（-1.886%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-1.886\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊现在约1558美元（1557.83四舍五入）",
+    "quote": "\"lastPrice\":\"1557.83000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1596美元（1595.89四舍五入）",
+    "quote": "\"highPrice\":\"1595.89000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1522美元（1521.80四舍五入）",
+    "quote": "\"lowPrice\":\"1521.80000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是13",
+    "quote": "\"value\": \"13\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是16",
+    "quote": "\"value\": \"16\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "特朗普12月28日在Truth Social上说美军对古巴发动精确打击",
+    "quote": "In a Truth Social post on Dec. 28, President Donald Trump said U.S. forces had launched a “precision strike against Cuba",
+    "source": "thestreet_before_bell_2026-12-28.txt"
+  },
+  {
+    "claim": "比特币12月27日下午一度到约50285美元",
+    "quote": "it reached a 24-hour high of $50,285",
+    "source": "thestreet_before_bell_2026-12-28.txt"
+  },
+  {
+    "claim": "比特币28日早些时候跌到约48111美元",
+    "quote": "By early Dec. 28, Bitcoin had fallen to $48,111",
+    "source": "thestreet_before_bell_2026-12-28.txt"
+  },
+  {
+    "claim": "12月24日美国现货比特币ETF流入将近2.81亿美元，是12月8日以来最多的一天",
+    "quote": "Investors put nearly $281 million into U.S. spot Bitcoin exchange-traded funds on Dec. 24, according to SoSoValue data. That was the biggest daily inflow since Dec. 8.",
+    "source": "thestreet_before_bell_2026-12-28.txt"
+  },
+  {
+    "claim": "野村12月28日公告转让Laser Digital 100%股份给Marex",
+    "quote": "Tokyo, December 28, 2026—Nomura Holdings, Inc.",
+    "source": "nomura_official_laser_2026-12-28.txt"
+  },
+  {
+    "claim": "100%股份全部转让",
+    "quote": "Nomura will transfer its entire equity interest (100%) in Laser Digital",
+    "source": "nomura_official_laser_2026-12-28.txt"
+  },
+  {
+    "claim": "预计2027年上半年完成",
+    "quote": "The Transaction is expected to close in the first half of 2027",
+    "source": "nomura_official_laser_2026-12-28.txt"
+  }
+]

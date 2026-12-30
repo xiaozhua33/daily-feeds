@@ -1,0 +1,77 @@
+Page image: https://cryptonews.com/wp-content/uploads/2026/12/CvQ6nsVyH0M0WEpSwPdMu_de8abfbad90c48d49c43c70cb54c1ec4.jpg
+
+Bybit froze 604K USDC tied to Coinbase exploit, investigator says
+
+# Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says 
+
+ Investigator Darcy said Bybit froze about 604,095 USDC sent to six deposit addresses after the Christmas Day Coinbase exploit. Neither company has confirmed it. 
+
+ 
+
+Author
+
+Enzo Arcilla
+
+ 
+
+Author
+
+ Enzo Arcilla 
+
+Part of the Team Since Nov 2026
+
+About Author
+
+Enzo Arcilla covers crypto news for Cryptonews.
+
+Last updated: December 27, 2026 
+
+Bybit froze approximately 604,095 USDC linked to the Christmas Day Coinbase exploit, on-chain investigator Darcy said on Saturday, December 26. That is less than 1% of the estimated haul.
+
+Darcy disclosed the freeze a day after Coinbase confirmed that corporate cash was taken through a platform bug, after analysts flagged roughly $80 million in withdrawals. Neither Bybit nor Coinbase has publicly confirmed it.
+
+Key takeaways
+
+- One Ethereum address received 401,992.28 USDC, about two-thirds of the frozen total.
+- Analyst MLM said the attackers swapped most of the haul for about 38,000 ETH and 18.7 million DAI.
+- Darcy’s team said preparations for the attack may have begun more than two months in advance.
+
+## The trace behind the freeze
+
+Darcy, an on-chain investigator at security firm Salus, wrote on X that attacker-linked addresses moved approximately 604,095 USDC into six Bybit deposit addresses across 17 transactions on Ethereum, Base, Arbitrum and Optimism. “We have coordinated with Bybit to freeze the associated funds,” Darcy wrote, thanking the exchange “for their swift response and support.”
+
+> During our investigation into the @coinbase exploit, we discovered that attacker-linked addresses transferred approximately 604,095 USDC to six Bybit deposit addresses across 17 transactions. We have coordinated with Bybit to freeze the associated funds. Special thanks to… https://t.co/Nbpz54cOXK pic.twitter.com/I8mZMl8Jov
+> 
+> — Darcy 链上调查⛑️ (@DarcyAri) December 26, 2026
+
+The largest deposit, 401,992.28 USDC, went to one Ethereum address. A Base address received 150,985 USDC and an Arbitrum address 42,956.70 USDC. Three smaller deposits on Base, Ethereum and Optimism, each between 2,500 and 3,100 USDC, made up the rest.
+
+Bybit has not independently confirmed the exact balance it froze. USDC traded at $0.9997 at 20:22 UTC on Sunday, which puts the frozen amount at about $604,000.
+
+## Most of the haul is in ETH and DAI
+
+USDC is a dollar stablecoin issued by Circle, which can freeze balances at the issuer level. Circle has no such control over ETH or DAI.
+
+MLM, an analyst who tracked about $80 million in withdrawals from Coinbase, said the attackers took mainly USDC plus some cbBTC, Coinbase’s wrapped Bitcoin, and swapped it for about 38,000 ETH and 18.7 million DAI. Ether traded at $1,606 at 20:22 UTC on Sunday, up 1.9% in 24 hours, which values 38,000 ETH at about $61 million.
+
+## Preparation may have started two months earlier
+
+Darcy’s team said further investigation suggests preparations for the attack may have begun more than two months in advance. The team drew that from withdrawal amounts, transaction intervals, token swaps and laundering patterns.
+
+It said it had found additional, previously undisclosed addresses that may have been involved in the preparation phase and “could provide crucial leads in the investigation.” The team did not say who controls them.
+
+## Coinbase’s statement and the loss estimates
+
+Coinbase said on X on December 25 that there was “no access to Coinbase systems or accounts” and that “a small amount of Coinbase corporate cash was taken through a bug in the platform.” It said the bug had been patched, that it was pursuing those responsible and working to recover the funds, and that customer funds were not affected.
+
+> There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform. The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds. This incident does not impact…
+> 
+> — Coinbase Support (@CoinbaseSupport) December 25, 2026
+
+Estimates of the loss differ. Blockchain tracker Lookonchain puts it at about $86 million, MLM at about $80 million, and Coinbase has endorsed neither figure.
+
+Coinbase reported a third-quarter operating profit of $61.7 million and $8.6 billion in cash and cash equivalents in its quarterly SEC filing. Either loss estimate is larger than that quarter’s operating profit.
+
+Darcy said the team will keep tracing the funds and investigating other associated addresses.
+
+© 2026 Cryptonews.All rights reserved

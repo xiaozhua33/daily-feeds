@@ -1,0 +1,53 @@
+
+# Turkey's Paribu Is Back to Full Service, Will Absorb $13.6 Million Hot Wallet Loss - Unchained
+URL: https://unchainedcrypto.com/turkeys-paribu-is-back-to-full-service-will-absorb-13-6-million-hot-wallet-loss/
+Published: 2026-12-24
+Author: David Okoya
+
+Turkey's Paribu Is Back to Full Service, Will Absorb $13.6 Million Hot Wallet Loss - Unchained
+
+# Turkey’s Paribu Is Back to Full Service, Will Absorb $13.6 Million Hot Wallet Loss
+
+CEO Yasin Oral says lira and crypto withdrawals are open again on every network, with a detailed findings report to follow.
+
+ Paribu says it will absorb its hot wallet loss 
+
+Unchained
+
+Edited by David Okoya
+
+ Posted December 24, 2026 at 4:45 am ET. 
+
+## Quick Take
+
+- Paribu says about $13.6 million left its hot wallets, and the Turkish exchange will cover the loss in full. 
+- CEO Yasin Oral says lira and crypto withdrawals are open again on every network after a phased reopening. 
+- Paribu has not said how the transactions were carried out; Oral promises a detailed findings report, without a date. 
+
+Turkish crypto exchange Paribu will absorb a loss of about $13.6 million from its hot wallets, founder and CEO Yasin Oral wrote on X Wednesday. Later in the day, he said lira and crypto withdrawals were open again on every network.
+
+The figure had been missing when Paribu reopened deposits late Tuesday ET. Hot wallets are the internet-connected wallets an exchange uses for daily operations.
+
+“Paribu is covering the loss in full, with no impact on our users,” Oral said. He counted 39 unauthorized transactions before the company’s policy engine, which checks withdrawal requests against preset rules, stopped the requests that followed.
+
+According to Oral, all 39 transactions fell within 12 minutes on Tuesday, starting at 2:24 p.m. ET.
+
+In a public announcement, Paribu said the amount equals a limited portion of its own assets. The company said it still meets its equity, capital adequacy and liquidity obligations under capital markets rules.
+
+## Where the Funds Went
+
+Oral shared a flow chart of the transfers. By Unchained’s count, it shows funds going first to 23 addresses across 16 networks. Six of those addresses, labeled only with the Ethereum layer 2 network Arbitrum, received about $5.2 million, or 38% of the total.
+
+About $9.9 million was sitting in 17 Ethereum wallets and had not moved since 4:38 p.m. ET Tuesday, Oral said in the Wednesday morning post. That is roughly 73% of the total. Unchained did not independently check the wallets onchain.
+
+Paribu’s blockchain analytics partners have labeled the attacker’s addresses, according to Oral. He said the exchange is also in contact with public institutions.
+
+## Withdrawals Return in Stages
+
+Bitcoin, Aptos and Sui withdrawals opened first, at 5:29 a.m. ET Wednesday, according to Paribu’s status page. Other networks followed through the day. Oral announced at 12:22 p.m. ET that the phased reopening was complete.
+
+Paribu has not said publicly how the transactions were carried out, and its technical review continues. Oral said he will publish a detailed findings report, along with what the company learned and the measures it has taken. He did not give a date.
+
+AI-assisted content: This article was produced with the assistance of AI tools and was reviewed, edited, and fact-checked by a member of the Unchained editorial team before publication.
+
+© COPYRIGHT 2026 LAURA SHIN MEDIA LLC. ALL RIGHTS RESERVED.

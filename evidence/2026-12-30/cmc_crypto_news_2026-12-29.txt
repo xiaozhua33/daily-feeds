@@ -1,0 +1,93 @@
+Page image: https://academy-public.coinmarketcap.com/optimized-uploads/3bef35514a5a4235aeac49c85dc43e95.jpg
+
+Crypto News Today: Mt. Gox Moves $1.66B, Strategy Skips Bitcoin | CoinMarketCap
+
+Key Facts
+
+Mt. Gox Moves $1.66B in Bitcoin, Strategy Skips a Week
+
+Coinbase Exploit Details Emerge, Lido Shifts $400M
+
+Vietnam Licenses First Exchange, UK Tax Deadline Nears
+
+Crypto Market Today: Bitcoin Slips, Venice Hits Record
+
+Crypto Market by the Numbers
+
+# Crypto News Today: Mt. Gox Moves $1.66B, Strategy Skips Bitcoin
+
+By Alex O'Donnell
+
+Dec 29, 2026
+
+Crypto news today, Dec. 29, 2026: Mt. Gox wallets moved $1.66B in Bitcoin, Strategy skipped its weekly buy and Vietnam licensed its first crypto exchange.
+
+#### Table of Contents
+
+- Key Facts
+- Mt. Gox Moves $1.66B in Bitcoin, Strategy Skips a Week
+- Coinbase Exploit Details Emerge, Lido Shifts $400M
+- Vietnam Licenses First Exchange, UK Tax Deadline Nears
+- Crypto Market Today: Bitcoin Slips, Venice Hits Record
+- Crypto Market by the Numbers
+
+## Key Facts
+
+- Wallets linked to Mt. Gox moved 34,358 BTC, worth about $1.66 billion, to new addresses on Dec. 28, though blockchain records do not show whether any was sold.
+- Strategy bought no Bitcoin from Dec. 21 to Dec. 27, its first week without a purchase since October, according to an SEC filing.
+- Bitcoin traded at $47,991, down 1.1% over 24 hours, while US spot Bitcoin ETFs drew $449 million over their past three sessions.
+
+Wallets linked to Mt. Gox, the crypto exchange that collapsed in 2014, moved 34,358 Bitcoin (BTC) worth about $1.66 billion to new addresses on Monday, Dec. 28.
+
+Meanwhile, in other news CoinMarketCap covered over the past 24 hours, Strategy (MSTR) went a week without buying Bitcoin for the first time since October, a blockchain analysis firm estimated that a Christmas Day exploit cost Coinbase (COIN) $87.56 million, and Vietnam licensed its first crypto exchange.
+
+## Mt. Gox Moves $1.66B in Bitcoin, Strategy Skips a Week
+
+Wallets linked to Mt. Gox split the $1.66 billion among eight addresses, and none of the Bitcoin had moved again when CoinMarketCap reported the transfers on Monday. Blockchain records do not show who controls those addresses, and the deadline to repay the exchange's creditors remains Oct. 31, 2027.
+
+Strategy spent $242.6 million buying back preferred stock during the week, using most of the $300 million it raised by selling common shares, according to a Monday SEC filing. The pause ended eight straight weeks of purchases and left its holdings at 855,000 BTC.
+
+In Japan, Metaplanet (3350) opened pre-registration for a rewards card on Tuesday that will pay Bitcoin on everyday spending. The company has not announced reward rates or named the exchange that will deliver the coins.
+
+## Coinbase Exploit Details Emerge, Lido Shifts $400M
+
+The attacker behind Coinbase's Christmas Day exploit moved $400,000 through its platform two days earlier, blockchain analysis firm BitOK said on Monday. BitOK called its $87.56 million loss estimate preliminary. Coinbase has said only that a small amount of corporate cash was taken and that customer funds were not affected.
+
+Lido DAO (LDO) is moving about $400 million off one operator, Launchnodes, after a security incident there. The 259,596 Ethereum (ETH) is about 2.75% of the coins in Lido's staking service, which said it saw no sign that validator keys were accessed.
+
+## Vietnam Licenses First Exchange, UK Tax Deadline Nears
+
+Vietnam's Ministry of Finance granted its first crypto exchange license to Sacom Crypto Asset Exchange, known as SCEX, on Dec. 24. The approval started a six-month countdown, after which domestic investors who trade outside licensed providers could face penalties.
+
+Crypto platforms in the UK have until Thursday to collect tax details from customers who already had accounts on Jan. 1, 2026. Users who give wrong details, or none, could be fined up to £300 ($380).
+
+Japan's SBI will let customers move its yen token out to external Ethereum wallets from Jan. 6. The stablecoin, JPYSC, had about 32.5 billion yen ($200 million) in circulation as of Dec. 24.
+
+## Crypto Market Today: Bitcoin Slips, Venice Hits Record
+
+Bitcoin slipped 1.1% over 24 hours to $47,991 at the time of writing. Buyers led futures trading on 17 of 23 days from Dec. 6 to Dec. 28, on-chain analyst Gaah found. Glassnode's reading is that a weekly close above $51,000 would lift Bitcoin out of its December range, while one below $41,000 would break it lower.
+
+US spot Bitcoin ETFs took in $147.9 million on Monday, their third straight session of inflows, for a total of $449.4 million, according to SoSoValue data. Ethereum ETFs lost $9.7 million the same day.
+
+Venice Token (VVV) rose to a record $38.83 on Tuesday before easing to $36.15. By March, about 82% fewer coins are set to reach the market each month as Venice cuts emissions and most vesting ends.
+
+Zcash (ZEC) rose 8.5% over 24 hours to $858, after leading the 10 largest coins earlier on Tuesday. The CMC Fear and Greed Index read 12, still in extreme fear.
+
+Looking ahead, Bitcoin's yearly close comes on Thursday at 23:59 UTC, and Venice plans its first emissions cut for Jan. 5.
+
+### Crypto Market by the Numbers
+
+- Bitcoin: $47,991, down 1.1% in 24 hours and up 6.5% over seven days
+- Ethereum: $1,534, down 0.5% in 24 hours and up 4.9% over seven days
+- Total crypto market cap: $1.75 trillion, down 0.4% in 24 hours and up 5.1% over seven days
+- Bitcoin dominance: 55.3%, down 0.3 points in 24 hours and up 0.9 points over seven days
+- CMC Altcoin Season Index: 40, up 5 points in 24 hours and down 13 points over seven days
+- CMC Fear and Greed Index: 12, extreme fear, down 1 point in 24 hours and up 3 points over seven days
+
+All figures are CoinMarketCap data at the time of writing.
+
+Alex O'Donnell
+
+Web3 founder and markets analyst with nearly a decade of experience covering global capital markets
+
+©2026 CoinMarketCap

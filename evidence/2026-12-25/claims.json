@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "比特币过去24小时涨了约3.4%（由Binance 24小时涨跌幅3.447%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"3.447\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币目前约48738美元（由48738.46000000四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"48738.46000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约49965美元（由49964.84000000四舍五入计算得出）",
+    "quote": "\"highPrice\":\"49964.84000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约46890美元（由46889.68000000四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"46889.68000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时涨了约1.4%（由Binance 24小时涨跌幅1.350%四舍五入计算得出）",
+    "quote": "\"priceChangePercent\":\"1.350\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊目前约1551美元（由1550.71000000四舍五入计算得出）",
+    "quote": "\"lastPrice\":\"1550.71000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1604美元（由1603.64000000四舍五入计算得出）",
+    "quote": "\"highPrice\":\"1603.64000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1515美元（由1514.58000000四舍五入计算得出）",
+    "quote": "\"lowPrice\":\"1514.58000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是13（极度恐惧）",
+    "quote": "\"value\": \"13\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是10（极度恐惧）",
+    "quote": "\"value\": \"10\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "中美同意将贸易休战期延长6个月，至2027年7月10日",
+    "quote": "US stocks rose on Thursday after the US and China agreed to extend their trade truce by six months, until July 10, 2027.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "比特币周四一度涨至49756美元，加密市场总市值24小时涨3.3%至1.78万亿美元",
+    "quote": "Bitcoin rose 5.9% on Thursday to $49,756 as of 15:12 UTC, while the total crypto market capitalization rose 3.3% over 24 hours to $1.78 trillion, according to TradingView data.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "美国现货比特币ETF周三录得1980万美元净流入，结束连续2天流出",
+    "quote": "There were some signs of improving investor demand on Wednesday, as US spot Bitcoin ETFs recorded $19.8 million in net inflows after two consecutive days of withdrawals, according to Farside Investors data.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "贝莱德净流入5870万美元，灰度净流出3920万美元",
+    "quote": "BlackRock led the inflows with $58.7 million, while Grayscale’s Bitcoin Trust recorded $39.2 million in withdrawals.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "今年以来投资者已从美国现货比特币ETF撤出近78亿美元，其中12月流出约20亿美元",
+    "quote": "Investors have pulled nearly $7.8 billion from the funds this year, including around $2 billion in December alone, according to SoSoValue data.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "比特币今年年初至今仍跌约43%",
+    "quote": "Despite Thursday’s gains, Bitcoin is also still down around 43% since the start of the year, while US spot Bitcoin exchange-traded funds (ETFs) are on track to record their first year of net outflows",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "12月25日Deribit将有约95亿美元比特币期权到期",
+    "quote": "Bitcoin could see bigger price swings on Friday, when around $9.5 billion in Bitcoin options are set to expire on crypto derivatives exchange Deribit on Friday.",
+    "source": "cointelegraph_btc_nears_50k_2026-12-24.txt"
+  },
+  {
+    "claim": "土耳其交易所Paribu热钱包损失约1360万美元，由平台全额承担",
+    "quote": "Turkish crypto exchange Paribu will absorb a loss of about $13.6 million from its hot wallets, founder and CEO Yasin Oral wrote on X Wednesday.",
+    "source": "unchained_paribu_reopens_2026-12-24.txt"
+  },
+  {
+    "claim": "此次事件共有39笔未经授权的转账，全部发生在12分钟内",
+    "quote": "He counted 39 unauthorized transactions before the company’s policy engine, which checks withdrawal requests against preset rules, stopped the requests that followed.\n\nAccording to Oral, all 39 transactions fell within 12 minutes on Tuesday, starting at 2:24 p.m. ET.",
+    "source": "unchained_paribu_reopens_2026-12-24.txt"
+  },
+  {
+    "claim": "被盗资金最初流向16个网络上的23个地址",
+    "quote": "By Unchained’s count, it shows funds going first to 23 addresses across 16 networks.",
+    "source": "unchained_paribu_reopens_2026-12-24.txt"
+  },
+  {
+    "claim": "约990万美元停留在17个以太坊钱包里，约占总损失的73%",
+    "quote": "About $9.9 million was sitting in 17 Ethereum wallets and had not moved since 4:38 p.m. ET Tuesday, Oral said in the Wednesday morning post. That is roughly 73% of the total.",
+    "source": "unchained_paribu_reopens_2026-12-24.txt"
+  }
+]

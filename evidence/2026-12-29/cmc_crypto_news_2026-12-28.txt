@@ -1,0 +1,93 @@
+Page image: https://academy-public.coinmarketcap.com/optimized-uploads/36899d7a502646a5ad5634b87cea397e.jpg
+
+Crypto News Today: Nomura to Sell Crypto Unit, ETFs Draw $282M | CoinMarketCap
+
+Key Facts
+
+Nomura to Sell Laser Digital, Sberbank Adds Bitcoin
+
+South Korea Sets Quantum Plan, Treasury Adds Safe Harbor
+
+Circle Must Face Drift Suit, GOPAX Reopens Withdrawals
+
+Crypto Market Today: Bitcoin Slips, ETFs Drew $282M
+
+Crypto Market by the Numbers
+
+# Crypto News Today: Nomura to Sell Crypto Unit, ETFs Draw $282M
+
+By Alex O'Donnell
+
+Dec 28, 2026
+
+Crypto news today, Dec. 28, 2026: Nomura agreed to sell Laser Digital to Marex, South Korea set a quantum plan and Bitcoin ETFs drew $282M on Dec. 24.
+
+#### Table of Contents
+
+- Key Facts
+- Nomura to Sell Laser Digital, Sberbank Adds Bitcoin
+- South Korea Sets Quantum Plan, Treasury Adds Safe Harbor
+- Circle Must Face Drift Suit, GOPAX Reopens Withdrawals
+- Crypto Market Today: Bitcoin Slips, ETFs Drew $282M
+- Crypto Market by the Numbers
+
+## Key Facts
+
+- Nomura agreed to sell its entire stake in crypto unit Laser Digital to broker Marex Group, with closing expected in the first half of 2027.
+- South Korea's financial regulator said on Dec. 28 that it plans to have crypto exchanges limit public key exposure in their wallets and weigh quantum risk when listing tokens.
+- Bitcoin traded at $48,686, down 2.5% over 24 hours, days after US spot Bitcoin ETFs drew $282 million on Christmas Eve.
+
+Japan's Nomura (NYSE: NMR) agreed to sell Laser Digital, the institutional crypto business it launched in 2022, to broker Marex Group (NASDAQ: MRX) in a deal announced on Monday, Dec. 28.
+
+Meanwhile, in other news CoinMarketCap covered over the past 24 hours and the Christmas break, South Korea set out post-quantum rules for crypto exchanges, the US Treasury gave state-licensed stablecoin issuers a 12-month safe harbor, and Russia's Sberbank opened Bitcoin (BTC) and Ethereum (ETH) trading in its app.
+
+## Nomura to Sell Laser Digital, Sberbank Adds Bitcoin
+
+Nomura will transfer its entire stake in the business, Laser Digital, to Marex, with closing expected in the first half of 2027 if regulators approve. CEO Kentaro Okuda said digital assets remain one of the group's core businesses, and Nomura plans to keep working with Laser Digital after the sale.
+
+Sberbank opened crypto trading in its online app on Dec. 24, letting clients buy and sell Bitcoin and Ethereum for rubles. The Russian bank said it had received more than 40,000 crypto wallet applications, and it plans to allow transfers to outside wallets in early 2027.
+
+In the US, BitMine (BMNR) executive chairman Tom Lee defended his $188 million pay package in a CNBC interview on Dec. 23. "The board designed that package, it's not something I created," Lee said.
+
+## South Korea Sets Quantum Plan, Treasury Adds Safe Harbor
+
+South Korea's Financial Services Commission presented a post-quantum plan for finance on Monday that would have crypto exchanges limit public key exposure in hot and cold wallets. Crypto service providers would start upgrading their systems in the fourth quarter of 2027 and finish between 2028 and 2030.
+
+The US Treasury finalized a safe harbor for state-licensed issuers on Dec. 23, letting those already operating keep issuing stablecoins for up to 12 months after the GENIUS Act takes effect on Jan. 18. They must have been state-approved and issuing before Dec. 1, 2026, and the rule caps how much more they can issue.
+
+## Circle Must Face Drift Suit, GOPAX Reopens Withdrawals
+
+Circle (CRCL) must face a proposed class action from Drift users after a US federal judge denied its motion to dismiss on Dec. 21. The users say Circle let hackers move stolen stablecoins without freezing them. The ruling does not find Circle liable, and the judge will wait for answers from Massachusetts' highest court before entering a final judgment.
+
+South Korean exchange GOPAX resumed some withdrawals and sell orders on Monday, 52 days after a threatening email led it to halt services. Buy orders will return in stages.
+
+Butter Network told users to revoke contract approvals on Dec. 24 after an attacker used one of its smart contracts to drain more than $3 million from wallets, based on estimates by security firm Blockaid.
+
+## Crypto Market Today: Bitcoin Slips, ETFs Drew $282M
+
+Bitcoin slipped 2.5% over 24 hours to $48,686 at the time of writing, days after US spot ETFs drew $282 million on Christmas Eve. That was their largest daily inflow since Dec. 8 and left the holiday week $7.4 million positive, according to SoSoValue data. Bitcoin had climbed above $50,200 on Sunday.
+
+Year-end tax selling has stayed light so far. Bitcoin that last moved one to 12 months ago made up 4,306 BTC of exchange deposits from Dec. 18 to Dec. 24, the least for that week since at least 2014, CryptoQuant data shows.
+
+Bitcoin miners shut down about 14% of computing power on the network between Dec. 16 and Dec. 24, according to on-chain analyst Gaah, who estimates that 10 mining companies sold 17,021 BTC from Dec. 1 to Dec. 22. Mining difficulty was cut 5.9% on Sunday, mempool.space data shows.
+
+On-chain analyst Darkfost said on Sunday that the current bear market is the longest on record, at 425 days when counted to the Dec. 5 low of $40,864. The CMC Fear and Greed Index read 12, still in extreme fear.
+
+Looking ahead, US investors have until Thursday, Dec. 31, to sell for a 2026 tax loss, and Bitcoin's yearly close comes the same day at 23:59 UTC.
+
+### Crypto Market by the Numbers
+
+- Bitcoin: $48,686, down 2.5% in 24 hours and up 8.1% over seven days
+- Ethereum: $1,544, down 3.2% in 24 hours and up 4.5% over seven days
+- Total crypto market cap: $1.76 trillion, down 2.4% in 24 hours and up 5.3% over seven days
+- Bitcoin dominance: 55.5%, down 0.1 points in 24 hours and up 1.4 points over seven days
+- CMC Altcoin Season Index: 33, down 5 points in 24 hours and down 20 points over seven days
+- CMC Fear and Greed Index: 12, extreme fear, down 1 point in 24 hours and up 3 points over seven days
+
+All figures are CoinMarketCap data at the time of writing.
+
+Alex O'Donnell
+
+Web3 founder and markets analyst with nearly a decade of experience covering global capital markets
+
+©2026 CoinMarketCap

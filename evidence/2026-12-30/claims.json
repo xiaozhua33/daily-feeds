@@ -1,0 +1,107 @@
+[
+  {
+    "claim": "比特币过去24小时跌了约1.1%（-1.056%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-1.056\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币现在约48180美元（48179.88四舍五入）",
+    "quote": "\"lastPrice\":\"48179.88000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最高约49300美元（49299.99四舍五入）",
+    "quote": "\"highPrice\":\"49299.99000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "比特币24小时最低约47736美元（47735.60四舍五入）",
+    "quote": "\"lowPrice\":\"47735.60000000\"",
+    "source": "binance_btcusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊过去24小时跌了约1.1%（-1.145%四舍五入，计算得出）",
+    "quote": "\"priceChangePercent\":\"-1.145\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊现在约1542美元（1541.53四舍五入）",
+    "quote": "\"lastPrice\":\"1541.53000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最高约1588美元（1587.85四舍五入）",
+    "quote": "\"highPrice\":\"1587.85000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "以太坊24小时最低约1524美元（1524.30四舍五入）",
+    "quote": "\"lowPrice\":\"1524.30000000\"",
+    "source": "binance_ethusdt_24hr.json"
+  },
+  {
+    "claim": "恐贪指数最新一期是12",
+    "quote": "\"value\": \"12\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "恐贪指数前一期是13",
+    "quote": "\"value\": \"13\"",
+    "source": "alternative_me_fng.json"
+  },
+  {
+    "claim": "Mt. Gox钱包转出约34358枚比特币",
+    "quote": "moved around 34,358 BTC ($1.66 billion)",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "价值约16.6亿美元（$1.66 billion换算，计算得出）",
+    "quote": "34,358 BTC ($1.66 billion)",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "美东时间晚上11点27分左右开始",
+    "quote": "starting at around 11:27 p.m. ET",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "上一次是6月2日，转了约7.39亿美元（$739 million换算，计算得出）",
+    "quote": "since June 2, when it moved around $739 million",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "如果转给外部，Mt. Gox只剩约28.813枚比特币",
+    "quote": "down to just 28.813 BTC",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "2014年被黑丢了大约85万枚比特币（850,000换算）",
+    "quote": "Mt. Gox lost around 850,000 BTC due to a hack in 2014",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "2024年7月开始还钱",
+    "quote": "started repaying creditors in July 2024",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "还款期限推迟到2027年10月31日",
+    "quote": "to Oct. 31, 2027",
+    "source": "theblock_mtgox_2026-12-28.txt"
+  },
+  {
+    "claim": "Strategy 12月21日到27日这一周",
+    "quote": "December 21, 2026 to December 27, 2026",
+    "source": "sec_strategy_8k_2026-12-28.txt"
+  },
+  {
+    "claim": "持有855000枚比特币（855,000）",
+    "quote": "855,000",
+    "source": "sec_strategy_8k_2026-12-28.txt"
+  },
+  {
+    "claim": "用2.426亿美元回购优先股（$242.6 million换算，计算得出）",
+    "quote": "$242.6 million in net proceeds from MSTR Stock sales were used to fund repurchases of STRC Stock",
+    "source": "sec_strategy_8k_2026-12-28.txt"
+  }
+]

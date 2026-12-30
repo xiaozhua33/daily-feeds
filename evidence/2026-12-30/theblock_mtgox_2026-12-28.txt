@@ -1,0 +1,43 @@
+Page image: https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/mt-gox-mark.png
+
+Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause | The Block
+
+2:01 AM · Dec 28, 2026· 2 min read
+
+Danny Park· Dec 28 Business
+
+Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause The Block Read →
+
+If the latest transfers were made to an outside entity, Mt. Gox's bitcoin holdings would be down to just 28.813 BTC, worth $1.39 million.
+
+# Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause
+
+If the latest transfers were made to an outside entity, Mt. Gox's bitcoin holdings would be down to just 28.813 BTC, worth $1.39 million.
+
+By Danny Park Edited by Timmy Shen December 28, 2026, 2:01AM EST
+
+## Quick take
+
+Mt. Gox, the cryptocurrency exchange that collapsed more than a decade ago, moved around 34,358 BTC ($1.66 billion) to unmarked wallet addresses late Sunday night.
+
+According to onchain data from Arkham Intelligence, Mt. Gox wallets moved the bitcoin Bitcoin BTC$48,223.00-0.59% primarily in two batches, starting at around 11:27 p.m. ET. Roughly 24,051.8 BTC ($1.16 billion) was transferred from Mt. Gox wallet "1N7jw" to a newly created address, "16X58."
+
+Shortly after, another 10,306.3 BTC ($498 million) moved from Mt. Gox wallet "14FEE" to a new address, "1CXk1." The sending address had received those funds six months ago from a separate Mt. Gox cold wallet.
+
+Both receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.
+
+These transfers marked the first moves Mt. Gox has made since June 2, when it moved around $739 million worth of bitcoin from one of its wallets to another. While Arkham has not yet identified the receiving addresses from Sunday's transactions, it remains possible that they belong to the platform itself. If the latest transfers were made to an outside entity, Mt. Gox's bitcoin holdings would be down to just 28.813 BTC, worth $1.39 million.
+
+Meanwhile, some early-day bitcoin owners and miners have been moving their decade-or-older bitcoin holdings to fresh addresses amid concerns about quantum computing, as AI advancements accelerate research into quantum systems that could threaten the cryptography protecting early Bitcoin addresses.
+
+BTC Price (The Block)
+
+## Repayments largely completed
+
+Mt. Gox lost around 850,000 BTC due to a hack in 2014 and subsequently filed for bankruptcy. The defunct exchange started repaying creditors in July 2024, but its rehabilitation trustee delayed the repayment deadline four times, from the original Oct. 31, 2023 deadline to Oct. 31, 2027.
+
+The trustee said in October this year that it has "largely completed" the base repayment, early lump-sum repayment, and intermediate repayment for creditors who have completed the necessary procedures. It noted that many creditors have not received theirs because they have not completed the procedures.
+
+© 2026 The Block. All Rights Reserved. This content is provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.
+
+© 2026 The Block. All rights reserved.

@@ -1,0 +1,21 @@
+Page image: https://www.trade2spike.com/og/news/bitcoin-tops-50700-after-christmas-options-expiry-then-slips-december-26-2026.png
+
+Bitcoin Tops $50,700 After Christmas Expiry, Then Slips
+
+# Bitcoin Tops $50,700 After Christmas Expiry, Then Slips
+
+Bitcoin rose to $50,704.68 on Binance on December 25, 2026, its first trade above $50,000 since December 10, after a $9.6 billion options expiry, then fell back below $49,000.
+
+Dec 26, 2026
+
+The biggest options expiry of the year passed without the fireworks some traders had braced for, and bitcoin went up rather than down. About 195,000 BTC of quarterly and annual options, worth roughly $9.6 billion, expired on Deribit at 08:00 UTC on Christmas Day, according to a count by CryptoTicker, and two hours later bitcoin traded at $50,704.68 on Binance. It was the first time the price had been above $50,000 since the early hours of December 10.
+
+The positioning had pointed higher for weeks without the price following. Calls made up about 123,500 BTC of the expiring open interest and puts about 71,400, a put-call ratio of 0.58, and the max pain level, where the most options would have expired worthless, was about $60,000. Nearly all of those calls had strikes above the market, so most expired with no value. That is the usual lesson of a large expiry: the strike everyone quotes is not a magnet, and once hedges tied to the contracts are unwound the price is free to move either way.
+
+It did not hold. Bitcoin closed the UTC day of December 25 at $49,907.12, up 1.41%, and by 04:00 UTC on Saturday it had dropped to $48,741.45, about 3.9% below the high, before trading near $48,950. Ether followed the same path, from $1,625.73 at its Christmas peak to $1,552.07 overnight, and solana and XRP gave back their gains too. There was no single piece of news behind either the rise or the fall; with US exchanges shut and spot bitcoin ETFs closed until Monday, volume was a fraction of a normal day.
+
+The bigger picture has not changed much. Bitcoin is about 43% lower than at the start of 2026, roughly 60% below its October 2025 record above $126,000 and still under its 50-day average of about $56,700. The Fear & Greed index read 15, extreme fear, on both December 25 and December 26. The one improvement in the flows came before the holiday, when US spot ETFs recorded net inflows on December 23 after three days of outflows.
+
+That makes Monday the real test. Once ETF flows resume and US stocks reopen, the market will show whether buyers are willing to pay above $50,000 with normal liquidity, or whether Christmas Day was a holiday move in a thin market. The minutes of the Fed's December meeting on Wednesday, December 30, are the main macro risk before the year ends.
+
+By Trade2Spike Team, in-house editorial team. About us · Methodology
